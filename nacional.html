@@ -2267,197 +2267,943 @@ function calculateRFEE(
 
 function renderCalculator(){
 
-  $("#view-calculator")
-    .innerHTML =
-      `
+  $("#view-calculator").innerHTML =
+    `
 
-      <div class="grid grid-2">
+    <div class="grid grid-2">
 
-        <div class="card">
+      <div class="card">
 
-          <h3>
-          Calculadora de puntos RFEE
-          </h3>
+        <h3>
+        Calculadora de puntos RFEE
+        </h3>
 
-          <div class="controls">
+        <div class="controls">
 
-            <label class="field">
+          <label class="field">
 
-            Posición
+            Posición final
 
             <input
               id="calcPosition"
               type="number"
               min="1"
+              step="1"
               value="1"
             >
 
-            </label>
+          </label>
 
 
-            <label class="field">
+          <label class="field">
 
-            Participantes
+            Nº participantes
 
             <input
               id="calcParticipants"
               type="number"
               min="2"
+              step="1"
               value="34"
             >
 
-            </label>
+          </label>
 
 
-            <label class="field">
+          <label class="field">
 
             Coeficiente
 
-            <select
-              id="calcCoefficient"
-            >
+            <select id="calcCoefficient">
 
               <option value="1">
-              Nacional ×1
+                Categoría propia ×1
               </option>
 
               <option value="1.25">
-              Campeonato ×1,25
+                Categoría superior ×1,25
+              </option>
+
+              <option value="1.25">
+                Cto. España categoría propia ×1,25
               </option>
 
               <option value="1.5">
-              Absoluto ×1,5
+                Cto. España categoría superior ×1,50
               </option>
 
             </select>
 
-            </label>
-
-          </div>
-
-
-          <div
-            id="calcResult"
-            class="result">
-          </div>
+          </label>
 
         </div>
 
 
-        <div class="card">
+        <div
+          id="calcResult"
+          class="result">
+        </div>
 
-          <h3>
-          Fórmula
-          </h3>
 
-          <p>
-
-          Puntos =
-          [Bonus +
-          1000 ×
-          (1,01 −
-          log10(posición) /
-          log10(participantes))]
-          × coeficiente.
-
-          </p>
-
-          <p class="small muted">
-
-          Bonus:
-          1.º 1414;
-          2.º 1212;
-          3.º-4.º 1010;
-          5.º-8.º 808;
-          9.º-16.º 606;
-          17.º-32.º 404;
-          33.º-64.º 202;
-          65.º-128.º 101.
-
-          </p>
-
+        <div
+          id="calcExplanation"
+          style="margin-top:12px">
         </div>
 
       </div>
-      `;
 
-  function update(){
 
-    const position =
+      <div class="card">
+
+        <h3>
+        Fórmula oficial RFEE 2026-27
+        </h3>
+
+        <p>
+
+          <b>
+          Puntos =
+          </b>
+
+          [
+
+          Bonus(posición)
+
+          +
+
+          1000 ×
+
+          (
+
+          1,01
+
+          −
+
+          log<sub>10</sub>(posición)
+
+          /
+
+          log<sub>10</sub>(participantes)
+
+          )
+
+          ]
+
+          × coeficiente
+
+        </p>
+
+
+        <p class="small muted">
+
+          Fórmula establecida en el apartado
+          1.4.1 de la Normativa para Rankings
+          Nacionales RFEE 2026-27.
+
+        </p>
+
+
+        <h3 style="margin-top:18px">
+        Bonus según posición
+        </h3>
+
+
+        <table>
+
+          <thead>
+
+            <tr>
+
+              <th>
+              Clasificación
+              </th>
+
+              <th class="number">
+              Bonus
+              </th>
+
+            </tr>
+
+          </thead>
+
+
+          <tbody>
+
+            <tr>
+              <td>1ª</td>
+              <td class="number">
+              1.414
+              </td>
+            </tr>
+
+            <tr>
+              <td>2ª</td>
+              <td class="number">
+              1.212
+              </td>
+            </tr>
+
+            <tr>
+              <td>3ª - 4ª</td>
+              <td class="number">
+              1.010
+              </td>
+            </tr>
+
+            <tr>
+              <td>5ª - 8ª</td>
+              <td class="number">
+              808
+              </td>
+            </tr>
+
+            <tr>
+              <td>9ª - 16ª</td>
+              <td class="number">
+              606
+              </td>
+            </tr>
+
+            <tr>
+              <td>17ª - 32ª</td>
+              <td class="number">
+              404
+              </td>
+            </tr>
+
+            <tr>
+              <td>33ª - 64ª</td>
+              <td class="number">
+              202
+              </td>
+            </tr>
+
+            <tr>
+              <td>65ª - 128ª</td>
+              <td class="number">
+              101
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+    </div>
+
+
+    <div class="card">
+
+      <h3>
+      Comparación según número
+      de participantes
+      </h3>
+
+      <p class="small muted">
+
+        Esta tabla permite comprobar
+        cómo cambia la puntuación para
+        la misma posición cuando cambia
+        el número de participantes.
+
+      </p>
+
+      <div
+        id="participantsComparison"
+        class="table-wrap">
+      </div>
+
+    </div>
+
+    `;
+
+
+  function updateCalculator(){
+
+    let position =
       Number(
-        $("#calcPosition")
-          .value
+        $("#calcPosition").value
       );
 
-    const participants =
+
+    let participants =
       Number(
-        $("#calcParticipants")
-          .value
+        $("#calcParticipants").value
       );
 
-    const coefficient =
+
+    let coefficient =
       Number(
-        $("#calcCoefficient")
-          .value
+        $("#calcCoefficient").value
       );
 
-    const points =
-      calculateRFEE(
-        position,
-        participants,
-        coefficient
-      );
 
-    $("#calcResult")
-      .innerHTML =
-        Number.isFinite(points)
-          ?
-          `
-          <span class="small muted">
+    /*
+     * Validar posición.
+     */
+
+    if(
+      !Number.isFinite(position)
+      ||
+      position < 1
+    ){
+
+      position = 1;
+
+    }
+
+
+    /*
+     * Validar participantes.
+     */
+
+    if(
+      !Number.isFinite(participants)
+      ||
+      participants < 2
+    ){
+
+      participants = 2;
+
+    }
+
+
+    /*
+     * Validar coeficiente.
+     */
+
+    if(
+      !Number.isFinite(coefficient)
+      ||
+      coefficient <= 0
+    ){
+
+      coefficient = 1;
+
+    }
+
+
+    position =
+      Math.floor(position);
+
+
+    participants =
+      Math.floor(participants);
+
+
+    /*
+     * No puede clasificarse 35ª
+     * si solo hay 34 participantes.
+     */
+
+    if(
+      position > *articipants
+    ){
+
+      $("#calc*esult")
+        .innerHTML =
+     *    `
+
+          <span class="smal* muted">
           Resultado
-          </span>
+     *    </span>
 
           <strong>
-          ${formatNumber(points)}
-          puntos
+  *       —
           </strong>
 
-          <span class="small muted">
-          Posición ${position}
-          de ${participants}
-          · coeficiente
-          ×${coefficient}
+    *     <span class="small muted">
+
+          La posición no puede ser
+          superior al número de
+          participantes.
+
           </span>
-          `
-          :
-          `
-          <span class="error">
-          Comprueba posición
-          y participantes.
-          </span>
+
           `;
+
+
+      $("#calcExplanation")
+        .innerHTML =
+          `
+
+          <div class="error">
+
+          Posición ${position}
+          no válida para una
+          competición de
+          ${participants}
+          participantes.
+
+          </div>
+
+          `;
+
+
+      $("#participantsComparison")
+        .innerHTML =
+          "";
+
+
+      return;
+
+    }
+
+
+    /*
+     * Fórmula oficial RFEE.
+     */
+
+    const positionBonus =
+     *bonus(
+        position
+      );
+
+*    const logPosition =
+      Math*log10(
+        position
+      );
+
+*    const logParticipants =
+      *ath.log10(
+        participants
+  *   );
+
+
+    const ratio =
+      logPosition
+      /
+      logParticipants;
+
+
+    const participationTerm =
+      1000
+      *
+      (
+        1.01
+        -
+        ratio
+      );
+
+
+    const basePoints =
+      positionBonus
+      +
+      participationTerm;
+
+
+    const finalPoints =
+      basePoints
+      *
+      coefficient;
+
+
+    /*
+     * Resultado principal.
+     */
+
+    $("#calcResult")
+      .inn*rHTML =
+        `
+
+        <span c*ass="small muted">
+        Resulta*o
+        </span>
+
+        <strong*
+
+        ${formatNumber(
+        * finalPoints
+        )}
+
+        p*ntos
+
+        </strong>
+
+        <*pan class="small muted">
+
+        *osición ${position}
+
+        de ${*articipants}
+
+        · coeficiente
+
+        ×${coefficient
+          .toLocaleString(
+            "es-ES"
+          )}
+
+        </span>
+
+        `;
+
+
+    /*
+     * Explicación.
+     */
+
+    if(
+      position === 1
+    ){
+
+      $("#calcExplanation")
+        .innerHTML =
+          `
+
+          <div class="note">
+
+            <b>
+            Caso especial de
+            la primera posición
+            </b>
+
+            <br><br>
+
+            La normativa RFEE indica
+            que la fórmula tiene en
+            cuenta la posición y el
+            número de participantes.
+
+            Sin embargo, para la
+            primera posición ocurre
+            matemáticamente:
+
+            <br><br>
+
+            log<sub>10</sub>(1)
+            =
+            <b>0</b>
+
+            <br><br>
+
+            Por tanto:
+
+            <br>
+
+            log<sub>10</sub>(1)
+
+            /
+
+            log<sub>10</sub>(${participants})
+
+            =
+
+            <b>0</b>
+
+            <br><br>
+
+            Puntos base:
+
+            <br>
+
+            1.414
+
+            +
+
+            1.000 ×
+
+            (1,01 − 0)
+
+            =
+
+            <b>
+            2.424,00 puntos
+            </b>
+
+            <br><br>
+
+            ${
+              coefficient === 1
+
+              ?
+
+              `
+              Con coeficiente ×1,
+              la ganadora obtiene
+              <b>2.424,00 puntos</b>
+              independientemente del
+              número de participantes.
+              `
+
+              :
+
+              `
+              Aplicando
+              coeficiente
+
+              ×${coefficient
+                  .toLocaleString(
+                    "es-ES"
+                  )}
+
+              :
+
+              <br><br>
+
+              2.424,00
+
+              ×
+
+              ${coefficient
+                  .toLocaleString(
+                    "es-ES"
+                  )}
+
+              =
+
+              <b>
+
+              ${formatNumber(
+                2424
+                *
+                coefficient
+              )}
+
+              puntos
+
+              </b>
+              `
+            }
+
+          </div>
+
+          `;
+
+    }
+
+    else{
+
+      $("#calcExplanation")
+        .innerHTML =
+          `
+
+          <div class="success">
+
+            <b>
+            El número de participantes
+            sí está afectando al cálculo.
+            </b>
+
+            <br><br>
+
+            Bonus de la posición:
+
+            <b>
+            ${formatNumber(
+              positionBonus
+            )}
+            </b>
+
+            <br><br>
+
+            log<sub>10</sub>(${position})
+            =
+
+            ${logPosition
+              .toFixed(5)}
+
+            <br>
+
+            log<sub>10</sub>(${participants})
+            =
+
+            ${logParticipants
+              .toFixed(5)}
+
+            <br><br>
+
+            Cociente:
+
+            ${ratio
+              .toFixed(5)}
+
+            <br><br>
+
+            Componente dependiente
+            de participantes:
+
+            <b>
+
+            ${formatNumber(
+              participationTerm
+            )}
+
+            </b>
+
+            <br><br>
+
+            Puntuación base:
+
+            <b>
+
+            ${formatNumber(
+              basePoints
+            )}
+
+            </b>
+
+            <br>
+
+            Coeficiente:
+
+            <b>
+
+            ×${coefficient
+              .toLocaleString(
+                "es-ES"
+              )}
+
+            </b>
+
+            <br><br>
+
+            Resultado:
+
+            <b>
+
+            ${formatNumber(
+              finalPoints
+            )}
+
+            puntos
+
+            </b>
+
+          </div>
+
+          `;
+
+    }
+
+
+    /*
+     * Comparativa de participantes.
+     */
+
+    const participantOptions =
+      [
+        10,
+        20,
+        25,
+        34,
+        42,
+        50,
+        55,
+        68,
+        100
+      ];
+
+
+    if(
+      !participantOptions
+        .includes(
+          participants
+        )
+    ){
+
+      participantOptions.push(
+        participants
+      );
+
+    }
+
+
+    participantOptions.sort(
+      (a,b) => a-b
+    );
+
+
+    const validOptions =
+      participantOptions.filter(
+        value =>
+          value >= position
+      );
+
+
+    $("#participantsComparison")
+      .innerHTML =
+        `
+
+        <table>
+
+          <thead>
+
+            <tr>
+
+              <th class="number">
+              Posición
+              </th>
+
+              <th class="number">
+              Participantes
+              </th>
+
+              <th class="number">
+              Bonus
+              </th>
+
+              <th class="number">
+              Puntos base
+              </th>
+
+              <th class="number">
+              Coef.
+              </th>
+
+              <th class="number">
+              Puntos finales
+              </th>
+
+            </tr>
+
+          </thead>
+
+
+          <tbody>
+
+          ${
+            validOptions
+              .map(
+                totalParticipants => {
+
+                  const comparisonBase =
+                    calculateRFEE(
+                      position,
+                      totalParticipants,
+                      1
+                    );
+
+
+                  const comparisonFinal =
+                    comparisonBase
+                    *
+                    coefficient;
+
+
+                  const selected =
+                    totalParticipants
+                    ===
+                    participants;
+
+
+                  return `
+
+                  <tr
+
+                    ${
+                      selected
+
+                      ?
+
+                      `style="
+                       background:#eef5ff;
+                       font-weight:700;
+                       "`
+
+                      :
+
+                      ""
+                    }
+
+                  >
+
+                    <td class="number">
+                    ${position}ª
+                    </td>
+
+                    <td class="number">
+                    ${totalParticipants}
+                    </td>
+
+                    <td class="number">
+
+                    ${formatNumber(
+                      positionBonus
+                    )}
+
+                    </td>
+
+                    <td class="number">
+
+                    ${formatNumber(
+                      comparisonBase
+                    )}
+
+                    </td>
+
+                    <td class="number">
+
+                    ×${coefficient
+                      .toLocaleString(
+                        "es-ES"
+                      )}
+
+                    </td>
+
+                    <td class="number">
+
+                    <b>
+
+                    ${formatNumber(
+                      comparisonFinal
+                    )}
+
+                    </b>
+
+                    </td>
+
+                  </tr>
+
+                  `;
+
+                }
+              )
+              .join("")
+          }
+
+          </tbody>
+
+        </table>
+
+        `;
 
   }
 
-  [
-    "calcPosition",
-    "calcParticipants",
-    "calcCoefficient"
-  ]
-  .forEach(
-    id => {
 
-      $("#" + id)
-        .oninput =
-          update;
+  /*
+   * Eventos.
+   */
 
-    }
-  );
+  $("#calcPosition")
+    .addEventListener(
+      "input",
+      updateCalculator
+    );
 
-  update();
+
+  $("#calcParticipants")
+    .addEventListener(
+      "input",
+      updateCalculator
+    );
+
+
+  $("#calcCoefficient")
+    .addEventListener(
+      "change",
+      updateCalculator
+    );
+
+
+  /*
+   * Primera ejecución.
+   */
+
+  updateCalculator();
 
 }
-
 
 /* =========================================================
    NORMATIVA
