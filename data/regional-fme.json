@@ -1,5 +1,5 @@
 {
-  "updated_at": "30/11/2026 07:51 UTC",
+  "updated_at": "30/11/2026 13:36 UTC",
   "sources": [
     {
       "name": "FME · Competición",
@@ -355,7 +355,128 @@
         "points": "4"
       }
     ],
-    "M20": [],
+    "M20": [
+      {
+        "position": 1,
+        "name": "1. LAIA MARTIN HERNANDEZ",
+        "club": "CLUB DE ESGRIMA LEGANES",
+        "points": "32"
+      },
+      {
+        "position": 2,
+        "name": "2. VIOLETA MARTI PRADA",
+        "club": "SALA DE ARMAS DE MADRID",
+        "points": "26"
+      },
+      {
+        "position": 3,
+        "name": "3. LUCIA JIMENO MORA",
+        "club": "CLUB DE ESGRIMA DE MADRID",
+        "points": "20"
+      },
+      {
+        "position": 4,
+        "name": "4. VALERIA VERDE ALONSO",
+        "club": "SALA DE ARMAS DE MADRID",
+        "points": "20"
+      },
+      {
+        "position": 5,
+        "name": "5. CARLA JIMENO MORA",
+        "club": "CLUB DE ESGRIMA DE MADRID",
+        "points": "14"
+      },
+      {
+        "position": 6,
+        "name": "6. LAURA VENTIMIGLIA",
+        "club": "SALA DE ARMAS SAN LORENZO DE EL ESCORIAL",
+        "points": "14"
+      },
+      {
+        "position": 7,
+        "name": "7. ANGELA MARTELLA MARTELLA",
+        "club": "CLUB DE ESGRIMA DE MADRID",
+        "points": "14"
+      },
+      {
+        "position": 8,
+        "name": "8. CLARA GÓMEZ DAMAS",
+        "club": "CLUB DE ESGRIMA DE MADRID",
+        "points": "14"
+      },
+      {
+        "position": 9,
+        "name": "9. CRISTINA LÓPEZ MARTÍNEZ",
+        "club": "CLUB DE ESGRIMA DE MADRID",
+        "points": "8"
+      },
+      {
+        "position": 10,
+        "name": "10. OLIMPIA HERNÁNDEZ GONZÁLEZ",
+        "club": "CLUB DE ESGRIMA EL GATO",
+        "points": "8"
+      },
+      {
+        "position": 11,
+        "name": "11. CARMEN DEL RIO MORENO",
+        "club": "CLUB DE ESGRIMA DE MADRID",
+        "points": "8"
+      },
+      {
+        "position": 12,
+        "name": "12. BELÉN DEL RÍO MORENO",
+        "club": "CLUB DE ESGRIMA DE MADRID",
+        "points": "8"
+      },
+      {
+        "position": 13,
+        "name": "13. PETRA ROHR LOPEZ",
+        "club": "SALA DE ARMAS SAN LORENZO DE EL ESCORIAL",
+        "points": "8"
+      },
+      {
+        "position": 14,
+        "name": "14. IRENE FERRERO CARBALLO",
+        "club": "SALA DE ARMAS SAN LORENZO DE EL ESCORIAL",
+        "points": "8"
+      },
+      {
+        "position": 15,
+        "name": "15. SOFIA SANCHEZ CORBELLA",
+        "club": "SALA DE ARMAS DE MADRID",
+        "points": "8"
+      },
+      {
+        "position": 16,
+        "name": "16. INES MUNRO DIAZ",
+        "club": "CLUB DE ESGRIMA DE MADRID",
+        "points": "8"
+      },
+      {
+        "position": 17,
+        "name": "17. ADRIANA VICENTE MORENO",
+        "club": "SALA DE ARMAS DE MADRID",
+        "points": "4"
+      },
+      {
+        "position": 18,
+        "name": "18. ANA ESTEVEZ BARATA",
+        "club": "SALA DE ARMAS SAN LORENZO DE EL ESCORIAL",
+        "points": "4"
+      },
+      {
+        "position": 19,
+        "name": "19. DAYLIN SUÑER",
+        "club": "SALA DE ARMAS SAN LORENZO DE EL ESCORIAL",
+        "points": "4"
+      },
+      {
+        "position": 20,
+        "name": "20. CELIA SANCHEZ CORBELLA",
+        "club": "SALA DE ARMAS DE MADRID",
+        "points": "4"
+      }
+    ],
     "ABS": [
       {
         "position": 1,
