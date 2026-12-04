@@ -1,6 +1,6 @@
 {
-  "updated_at": "04/12/2026 02:33 UTC",
-  "source_updated_at": "2026-12-04T02:33:06+00:00",
+  "updated_at": "04/12/2026 07:41 UTC",
+  "source_updated_at": "2026-12-04T07:41:04+00:00",
   "season": "2026-2027",
   "filters": {
     "weapon": "Sable",
@@ -2427,7 +2427,7 @@
     },
     {
       "date": "27/02/2027",
-      "name": "LIGA NACIONAL PLATA 2ª JORNADA",
+      "name": "LIGA NACIONAL IBERDROLA 2ª JORNADA",
       "category": "ABS",
       "modality": "E",
       "location": "SF ABS",
@@ -2437,7 +2437,7 @@
     },
     {
       "date": "27/02/2027",
-      "name": "LIGA NACIONAL IBERDROLA 2ª JORNADA",
+      "name": "LIGA NACIONAL PLATA 2ª JORNADA",
       "category": "ABS",
       "modality": "E",
       "location": "SF ABS",
@@ -2488,7 +2488,7 @@
   ],
   "results": [],
   "internal_rankings_status": "fallback",
-  "internal_rankings_updated_at": "04/12/2026 02:33 UTC",
+  "internal_rankings_updated_at": "04/12/2026 07:41 UTC",
   "internal_rankings": {
     "M17": {
       "label": "Cadete",
