@@ -1,6 +1,6 @@
 {
-  "updated_at": "08/12/2026 13:33 UTC",
-  "source_updated_at": "2026-12-08T13:33:27+00:00",
+  "updated_at": "08/12/2026 19:16 UTC",
+  "source_updated_at": "2026-12-08T19:16:46+00:00",
   "season": "2026-2027",
   "filters": {
     "weapon": "Sable",
@@ -1020,29 +1020,29 @@
       },
       {
         "position": 41,
-        "first_name": "41. DANIELLA",
-        "last_name": "AYALA PULLA",
-        "full_name": "41. DANIELLA AYALA PULLA",
-        "birth_date": "03/09/2012",
-        "birth_year": "2012",
-        "club": "ECC-BU",
-        "points": 218.45
-      },
-      {
-        "position": 42,
-        "first_name": "42. LEIRE",
+        "first_name": "41. LEIRE",
         "last_name": "MORO",
-        "full_name": "42. LEIRE MORO",
+        "full_name": "41. LEIRE MORO",
         "birth_date": "04/12/2011",
         "birth_year": "2011",
         "club": "CEEC-M",
         "points": 218.45
       },
       {
+        "position": 42,
+        "first_name": "42. DANIELLA",
+        "last_name": "AYALA PULLA",
+        "full_name": "42. DANIELLA AYALA PULLA",
+        "birth_date": "03/09/2012",
+        "birth_year": "2012",
+        "club": "ECC-BU",
+        "points": 218.45
+      },
+      {
         "position": 9999,
-        "first_name": "46. INES",
+        "first_name": "45. INES",
         "last_name": "SANCHEZ JULIAN",
-        "full_name": "46. INES SANCHEZ JULIAN",
+        "full_name": "45. INES SANCHEZ JULIAN",
         "birth_date": "25/05/2010",
         "birth_year": "2010",
         "club": "CEEC-M",
@@ -1050,9 +1050,9 @@
       },
       {
         "position": 9999,
-        "first_name": "44. KEILA AIMARÁ",
+        "first_name": "43. KEILA AIMARÁ",
         "last_name": "GONZALEZ PEREZ",
-        "full_name": "44. KEILA AIMARÁ GONZALEZ PEREZ",
+        "full_name": "43. KEILA AIMARÁ GONZALEZ PEREZ",
         "birth_date": "04/03/2014",
         "birth_year": "2014",
         "club": "CETORRE-MA",
@@ -1060,9 +1060,9 @@
       },
       {
         "position": 9999,
-        "first_name": "45. MARIA",
+        "first_name": "44. MARIA",
         "last_name": "MUÑOZ VILA",
-        "full_name": "45. MARIA MUÑOZ VILA",
+        "full_name": "44. MARIA MUÑOZ VILA",
         "birth_date": "30/11/2012",
         "birth_year": "2012",
         "club": "CEEC-M",
@@ -1070,9 +1070,9 @@
       },
       {
         "position": 9999,
-        "first_name": "43. MELANIA",
+        "first_name": "46. MELANIA",
         "last_name": "TUDELA MARTINEZ",
-        "full_name": "43. MELANIA TUDELA MARTINEZ",
+        "full_name": "46. MELANIA TUDELA MARTINEZ",
         "birth_date": "27/10/2012",
         "birth_year": "2012",
         "club": "CETORRE-MA",
@@ -2427,7 +2427,7 @@
     },
     {
       "date": "27/02/2027",
-      "name": "LIGA NACIONAL PLATA 2ª JORNADA",
+      "name": "LIGA NACIONAL IBERDROLA 2ª JORNADA",
       "category": "ABS",
       "modality": "E",
       "location": "SF ABS",
@@ -2437,7 +2437,7 @@
     },
     {
       "date": "27/02/2027",
-      "name": "LIGA NACIONAL IBERDROLA 2ª JORNADA",
+      "name": "LIGA NACIONAL PLATA 2ª JORNADA",
       "category": "ABS",
       "modality": "E",
       "location": "SF ABS",
@@ -2488,7 +2488,7 @@
   ],
   "results": [],
   "internal_rankings_status": "fallback",
-  "internal_rankings_updated_at": "08/12/2026 13:33 UTC",
+  "internal_rankings_updated_at": "08/12/2026 19:16 UTC",
   "internal_rankings": {
     "M17": {
       "label": "Cadete",
