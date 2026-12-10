@@ -1,6 +1,6 @@
 {
-  "updated_at": "09/12/2026 19:20 UTC",
-  "source_updated_at": "2026-12-09T19:20:49+00:00",
+  "updated_at": "10/12/2026 01:56 UTC",
+  "source_updated_at": "2026-12-10T01:56:30+00:00",
   "season": "2026-2027",
   "filters": {
     "weapon": "Sable",
@@ -46,22 +46,22 @@
       },
       {
         "position": 3,
-        "first_name": "3. YUXIN",
-        "last_name": "CHEN",
-        "full_name": "3. YUXIN CHEN",
-        "birth_date": "07/03/2014",
+        "first_name": "3. BLANCA",
+        "last_name": "BENGOECHEA DE LUIS",
+        "full_name": "3. BLANCA BENGOECHEA DE LUIS",
+        "birth_date": "18/03/2014",
         "birth_year": "2014",
-        "club": "EHB-B",
+        "club": "CE-M",
         "points": 1678.7
       },
       {
         "position": 4,
-        "first_name": "4. BLANCA",
-        "last_name": "BENGOECHEA DE LUIS",
-        "full_name": "4. BLANCA BENGOECHEA DE LUIS",
-        "birth_date": "18/03/2014",
+        "first_name": "4. YUXIN",
+        "last_name": "CHEN",
+        "full_name": "4. YUXIN CHEN",
+        "birth_date": "07/03/2014",
         "birth_year": "2014",
-        "club": "CE-M",
+        "club": "EHB-B",
         "points": 1678.7
       },
       {
@@ -226,22 +226,22 @@
       },
       {
         "position": 21,
-        "first_name": "21. GADEA",
-        "last_name": "PRADO DEL ESTAL",
-        "full_name": "21. GADEA PRADO DEL ESTAL",
-        "birth_date": "29/05/2014",
-        "birth_year": "2014",
-        "club": "ELGATO-M",
+        "first_name": "21. ELIZABETH",
+        "last_name": "TISHINA",
+        "full_name": "21. ELIZABETH TISHINA",
+        "birth_date": "03/08/2015",
+        "birth_year": "2015",
+        "club": "CED-V",
         "points": 453.71
       },
       {
         "position": 22,
-        "first_name": "22. ELIZABETH",
-        "last_name": "TISHINA",
-        "full_name": "22. ELIZABETH TISHINA",
-        "birth_date": "03/08/2015",
-        "birth_year": "2015",
-        "club": "CED-V",
+        "first_name": "22. GADEA",
+        "last_name": "PRADO DEL ESTAL",
+        "full_name": "22. GADEA PRADO DEL ESTAL",
+        "birth_date": "29/05/2014",
+        "birth_year": "2014",
+        "club": "ELGATO-M",
         "points": 453.71
       },
       {
@@ -1050,9 +1050,9 @@
       },
       {
         "position": 9999,
-        "first_name": "47. AINA",
+        "first_name": "48. AINA",
         "last_name": "PARDO VÁZQUEZ",
-        "full_name": "47. AINA PARDO VÁZQUEZ",
+        "full_name": "48. AINA PARDO VÁZQUEZ",
         "birth_date": "10/05/2012",
         "birth_year": "2012",
         "club": "SAM-B",
@@ -1060,9 +1060,9 @@
       },
       {
         "position": 9999,
-        "first_name": "48. INES",
+        "first_name": "45. INES",
         "last_name": "SANCHEZ JULIAN",
-        "full_name": "48. INES SANCHEZ JULIAN",
+        "full_name": "45. INES SANCHEZ JULIAN",
         "birth_date": "25/05/2010",
         "birth_year": "2010",
         "club": "CEEC-M",
@@ -1070,9 +1070,9 @@
       },
       {
         "position": 9999,
-        "first_name": "44. KEILA AIMARÁ",
+        "first_name": "46. KEILA AIMARÁ",
         "last_name": "GONZALEZ PEREZ",
-        "full_name": "44. KEILA AIMARÁ GONZALEZ PEREZ",
+        "full_name": "46. KEILA AIMARÁ GONZALEZ PEREZ",
         "birth_date": "04/03/2014",
         "birth_year": "2014",
         "club": "CETORRE-MA",
@@ -1080,9 +1080,9 @@
       },
       {
         "position": 9999,
-        "first_name": "45. MARIA",
+        "first_name": "44. MARIA",
         "last_name": "MUÑOZ VILA",
-        "full_name": "45. MARIA MUÑOZ VILA",
+        "full_name": "44. MARIA MUÑOZ VILA",
         "birth_date": "30/11/2012",
         "birth_year": "2012",
         "club": "CEEC-M",
@@ -1090,9 +1090,9 @@
       },
       {
         "position": 9999,
-        "first_name": "46. MELANIA",
+        "first_name": "47. MELANIA",
         "last_name": "TUDELA MARTINEZ",
-        "full_name": "46. MELANIA TUDELA MARTINEZ",
+        "full_name": "47. MELANIA TUDELA MARTINEZ",
         "birth_date": "27/10/2012",
         "birth_year": "2012",
         "club": "CETORRE-MA",
@@ -2477,7 +2477,7 @@
     },
     {
       "date": "27/02/2027",
-      "name": "LIGA NACIONAL IBERDROLA 2ª JORNADA",
+      "name": "LIGA NACIONAL PLATA 2ª JORNADA",
       "category": "ABS",
       "modality": "E",
       "location": "SF ABS",
@@ -2487,7 +2487,7 @@
     },
     {
       "date": "27/02/2027",
-      "name": "LIGA NACIONAL PLATA 2ª JORNADA",
+      "name": "LIGA NACIONAL IBERDROLA 2ª JORNADA",
       "category": "ABS",
       "modality": "E",
       "location": "SF ABS",
@@ -2538,7 +2538,7 @@
   ],
   "results": [],
   "internal_rankings_status": "fallback",
-  "internal_rankings_updated_at": "09/12/2026 19:20 UTC",
+  "internal_rankings_updated_at": "10/12/2026 01:56 UTC",
   "internal_rankings": {
     "M17": {
       "label": "Cadete",
