@@ -1,6 +1,6 @@
 {
-  "updated_at": "10/12/2026 19:44 UTC",
-  "source_updated_at": "2026-12-10T19:44:05+00:00",
+  "updated_at": "11/12/2026 01:57 UTC",
+  "source_updated_at": "2026-12-11T01:57:25+00:00",
   "season": "2026-2027",
   "filters": {
     "weapon": "Sable",
@@ -1692,19 +1692,29 @@
       },
       {
         "position": 60,
-        "first_name": "60. OLAIA",
+        "first_name": "60. SARA",
+        "last_name": "MARTIN HAGEL",
+        "full_name": "60. SARA MARTIN HAGEL",
+        "birth_date": "26/10/2012",
+        "birth_year": "2012",
+        "club": "SASLE-M",
+        "points": 39.79
+      },
+      {
+        "position": 61,
+        "first_name": "61. OLAIA",
         "last_name": "URRUTXURTU MARTINEZ",
-        "full_name": "60. OLAIA URRUTXURTU MARTINEZ",
+        "full_name": "61. OLAIA URRUTXURTU MARTINEZ",
         "birth_date": "05/11/2010",
         "birth_year": "2010",
         "club": "CEI-SS",
         "points": 35.58
       },
       {
-        "position": 61,
-        "first_name": "61. LUPE",
+        "position": 62,
+        "first_name": "62. LUPE",
         "last_name": "HERNANDEZ MARTINEZ",
-        "full_name": "61. LUPE HERNANDEZ MARTINEZ",
+        "full_name": "62. LUPE HERNANDEZ MARTINEZ",
         "birth_date": "18/03/2009",
         "birth_year": "2009",
         "club": "CEI-SS",
@@ -2538,7 +2548,7 @@
   ],
   "results": [],
   "internal_rankings_status": "fallback",
-  "internal_rankings_updated_at": "10/12/2026 19:44 UTC",
+  "internal_rankings_updated_at": "11/12/2026 01:57 UTC",
   "internal_rankings": {
     "M17": {
       "label": "Cadete",
@@ -3336,8 +3346,8 @@
       ]
     },
     "M20": {
-      "rows": 61,
-      "positive_points": 61,
+      "rows": 62,
+      "positive_points": 62,
       "maximum_points": 5899.4,
       "first_two": [
         "1. LUCIA JIMENO MORA",
