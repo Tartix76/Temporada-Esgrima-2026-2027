@@ -1,6 +1,6 @@
 {
-  "updated_at": "20/12/2026 18:13 UTC",
-  "source_updated_at": "2026-12-20T18:13:33+00:00",
+  "updated_at": "20/12/2026 18:42 UTC",
+  "source_updated_at": "2026-12-20T18:42:35+00:00",
   "season": "2026-2027",
   "filters": {
     "weapon": "Sable",
@@ -1020,22 +1020,22 @@
       },
       {
         "position": 41,
-        "first_name": "41. DANIELLA",
-        "last_name": "AYALA PULLA",
-        "full_name": "41. DANIELLA AYALA PULLA",
-        "birth_date": "03/09/2012",
-        "birth_year": "2012",
-        "club": "ECC-BU",
+        "first_name": "41. LEIRE",
+        "last_name": "MORO",
+        "full_name": "41. LEIRE MORO",
+        "birth_date": "04/12/2011",
+        "birth_year": "2011",
+        "club": "CEEC-M",
         "points": 218.45
       },
       {
         "position": 42,
-        "first_name": "42. LEIRE",
-        "last_name": "MORO",
-        "full_name": "42. LEIRE MORO",
-        "birth_date": "04/12/2011",
-        "birth_year": "2011",
-        "club": "CEEC-M",
+        "first_name": "42. DANIELLA",
+        "last_name": "AYALA PULLA",
+        "full_name": "42. DANIELLA AYALA PULLA",
+        "birth_date": "03/09/2012",
+        "birth_year": "2012",
+        "club": "ECC-BU",
         "points": 218.45
       },
       {
@@ -1050,9 +1050,9 @@
       },
       {
         "position": 9999,
-        "first_name": "47. AINA",
+        "first_name": "46. AINA",
         "last_name": "PARDO VÁZQUEZ",
-        "full_name": "47. AINA PARDO VÁZQUEZ",
+        "full_name": "46. AINA PARDO VÁZQUEZ",
         "birth_date": "10/05/2012",
         "birth_year": "2012",
         "club": "SAM-B",
@@ -1060,9 +1060,9 @@
       },
       {
         "position": 9999,
-        "first_name": "45. ANA",
+        "first_name": "49. ANA",
         "last_name": "ESTEVEZ BARATA",
-        "full_name": "45. ANA ESTEVEZ BARATA",
+        "full_name": "49. ANA ESTEVEZ BARATA",
         "birth_date": "05/02/2010",
         "birth_year": "2010",
         "club": "SASLE-M",
@@ -1070,9 +1070,9 @@
       },
       {
         "position": 9999,
-        "first_name": "48. INES",
+        "first_name": "44. INES",
         "last_name": "SANCHEZ JULIAN",
-        "full_name": "48. INES SANCHEZ JULIAN",
+        "full_name": "44. INES SANCHEZ JULIAN",
         "birth_date": "25/05/2010",
         "birth_year": "2010",
         "club": "CEEC-M",
@@ -1080,9 +1080,9 @@
       },
       {
         "position": 9999,
-        "first_name": "46. KEILA AIMARÁ",
+        "first_name": "47. KEILA AIMARÁ",
         "last_name": "GONZALEZ PEREZ",
-        "full_name": "46. KEILA AIMARÁ GONZALEZ PEREZ",
+        "full_name": "47. KEILA AIMARÁ GONZALEZ PEREZ",
         "birth_date": "04/03/2014",
         "birth_year": "2014",
         "club": "CETORRE-MA",
@@ -1090,9 +1090,9 @@
       },
       {
         "position": 9999,
-        "first_name": "49. MARIA",
+        "first_name": "45. MARIA",
         "last_name": "MUÑOZ VILA",
-        "full_name": "49. MARIA MUÑOZ VILA",
+        "full_name": "45. MARIA MUÑOZ VILA",
         "birth_date": "30/11/2012",
         "birth_year": "2012",
         "club": "CEEC-M",
@@ -1100,9 +1100,9 @@
       },
       {
         "position": 9999,
-        "first_name": "44. MELANIA",
+        "first_name": "48. MELANIA",
         "last_name": "TUDELA MARTINEZ",
-        "full_name": "44. MELANIA TUDELA MARTINEZ",
+        "full_name": "48. MELANIA TUDELA MARTINEZ",
         "birth_date": "27/10/2012",
         "birth_year": "2012",
         "club": "CETORRE-MA",
@@ -2471,15 +2471,63 @@
       "event_link_status": "unverified"
     },
     {
-      "date": "06/02/2027",
-      "name": "TNR M15",
-      "category": "M15",
+      "date": "30/01/2027",
+      "name": "TLM",
+      "category": "VET30",
       "modality": "I",
-      "location": "SF M15",
+      "location": "SF VET30",
       "type": "Competición RFEE",
       "scope": "N",
       "registration_deadline": "",
-      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10540",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10486",
+      "event_link_status": "verified"
+    },
+    {
+      "date": "30/01/2027",
+      "name": "TLM",
+      "category": "VET40",
+      "modality": "I",
+      "location": "SF VET40",
+      "type": "Competición RFEE",
+      "scope": "N",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10487",
+      "event_link_status": "verified"
+    },
+    {
+      "date": "30/01/2027",
+      "name": "TLM",
+      "category": "VET50",
+      "modality": "I",
+      "location": "SF VET50",
+      "type": "Competición RFEE",
+      "scope": "N",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10488",
+      "event_link_status": "verified"
+    },
+    {
+      "date": "30/01/2027",
+      "name": "TLM",
+      "category": "VET60",
+      "modality": "I",
+      "location": "SF VET60",
+      "type": "Competición RFEE",
+      "scope": "N",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10489",
+      "event_link_status": "verified"
+    },
+    {
+      "date": "30/01/2027",
+      "name": "TLM",
+      "category": "VET70",
+      "modality": "I",
+      "location": "SF VET70",
+      "type": "Competición RFEE",
+      "scope": "N",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10490",
       "event_link_status": "verified"
     },
     {
@@ -2495,15 +2543,15 @@
       "event_link_status": "verified"
     },
     {
-      "date": "27/02/2027",
-      "name": "LIGA NACIONAL PLATA 2ª JORNADA",
-      "category": "ABS",
-      "modality": "E",
-      "location": "SF ABS",
+      "date": "06/02/2027",
+      "name": "TNR M15",
+      "category": "M15",
+      "modality": "I",
+      "location": "SF M15",
       "type": "Competición RFEE",
       "scope": "N",
       "registration_deadline": "",
-      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10561",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10540",
       "event_link_status": "verified"
     },
     {
@@ -2516,6 +2564,18 @@
       "scope": "N",
       "registration_deadline": "",
       "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10560",
+      "event_link_status": "verified"
+    },
+    {
+      "date": "27/02/2027",
+      "name": "LIGA NACIONAL PLATA 2ª JORNADA",
+      "category": "ABS",
+      "modality": "E",
+      "location": "SF ABS",
+      "type": "Competición RFEE",
+      "scope": "N",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10561",
       "event_link_status": "verified"
     },
     {
@@ -2542,6 +2602,66 @@
       "event_link_status": "unverified"
     },
     {
+      "date": "13/03/2027",
+      "name": "TLM",
+      "category": "VET30",
+      "modality": "I",
+      "location": "SF VET30",
+      "type": "Competición RFEE",
+      "scope": "N",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10523",
+      "event_link_status": "verified"
+    },
+    {
+      "date": "13/03/2027",
+      "name": "TLM",
+      "category": "VET40",
+      "modality": "I",
+      "location": "SF VET40",
+      "type": "Competición RFEE",
+      "scope": "N",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10524",
+      "event_link_status": "verified"
+    },
+    {
+      "date": "13/03/2027",
+      "name": "TLM",
+      "category": "VET50",
+      "modality": "I",
+      "location": "SF VET50",
+      "type": "Competición RFEE",
+      "scope": "N",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10525",
+      "event_link_status": "verified"
+    },
+    {
+      "date": "13/03/2027",
+      "name": "TLM",
+      "category": "VET60",
+      "modality": "I",
+      "location": "SF VET60",
+      "type": "Competición RFEE",
+      "scope": "N",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10526",
+      "event_link_status": "verified"
+    },
+    {
+      "date": "13/03/2027",
+      "name": "TLM",
+      "category": "VET70",
+      "modality": "I",
+      "location": "SF VET70",
+      "type": "Competición RFEE",
+      "scope": "N",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10527",
+      "event_link_status": "verified"
+    },
+    {
       "date": "20/03/2027",
       "name": "CIRCUITO EUROPEO M-14",
       "category": "ABS",
@@ -2551,6 +2671,18 @@
       "scope": "I",
       "registration_deadline": "",
       "event_link_status": "unverified"
+    },
+    {
+      "date": "20/03/2027",
+      "name": "CIRCUITO EUROPEO M-14",
+      "category": "M14",
+      "modality": "I",
+      "location": "SF M14",
+      "type": "Competición RFEE",
+      "scope": "I",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10293",
+      "event_link_status": "verified"
     },
     {
       "date": "17/04/2027",
@@ -2567,7 +2699,7 @@
   ],
   "results": [],
   "internal_rankings_status": "fallback",
-  "internal_rankings_updated_at": "20/12/2026 18:13 UTC",
+  "internal_rankings_updated_at": "20/12/2026 18:42 UTC",
   "internal_rankings": {
     "M17": {
       "label": "Cadete",
