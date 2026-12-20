@@ -2443,7 +2443,9 @@
       "location": "SF M17",
       "type": "Competición RFEE",
       "scope": "N",
-      "registration_deadline": ""
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10454",
+      "event_link_status": "verified"
     },
     {
       "date": "09/01/2027",
@@ -2453,7 +2455,9 @@
       "location": "SF M17",
       "type": "Competición RFEE",
       "scope": "I",
-      "registration_deadline": ""
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10574",
+      "event_link_status": "verified"
     },
     {
       "date": "30/01/2027",
@@ -2463,17 +2467,68 @@
       "location": "SF VET70",
       "type": "Competición RFEE",
       "scope": "N",
-      "registration_deadline": ""
+      "registration_deadline": "",
+      "event_link_status": "unverified"
     },
     {
-      "date": "06/02/2027",
-      "name": "TNR M15",
-      "category": "M15",
+      "date": "30/01/2027",
+      "name": "TLM",
+      "category": "VET30",
       "modality": "I",
-      "location": "SF M15",
+      "location": "SF VET30",
       "type": "Competición RFEE",
       "scope": "N",
-      "registration_deadline": ""
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10486",
+      "event_link_status": "verified"
+    },
+    {
+      "date": "30/01/2027",
+      "name": "TLM",
+      "category": "VET40",
+      "modality": "I",
+      "location": "SF VET40",
+      "type": "Competición RFEE",
+      "scope": "N",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10487",
+      "event_link_status": "verified"
+    },
+    {
+      "date": "30/01/2027",
+      "name": "TLM",
+      "category": "VET50",
+      "modality": "I",
+      "location": "SF VET50",
+      "type": "Competición RFEE",
+      "scope": "N",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10488",
+      "event_link_status": "verified"
+    },
+    {
+      "date": "30/01/2027",
+      "name": "TLM",
+      "category": "VET60",
+      "modality": "I",
+      "location": "SF VET60",
+      "type": "Competición RFEE",
+      "scope": "N",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10489",
+      "event_link_status": "verified"
+    },
+    {
+      "date": "30/01/2027",
+      "name": "TLM",
+      "category": "VET70",
+      "modality": "I",
+      "location": "SF VET70",
+      "type": "Competición RFEE",
+      "scope": "N",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10490",
+      "event_link_status": "verified"
     },
     {
       "date": "06/02/2027",
@@ -2483,7 +2538,21 @@
       "location": "SF M13",
       "type": "Competición RFEE",
       "scope": "N",
-      "registration_deadline": ""
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10542",
+      "event_link_status": "verified"
+    },
+    {
+      "date": "06/02/2027",
+      "name": "TNR M15",
+      "category": "M15",
+      "modality": "I",
+      "location": "SF M15",
+      "type": "Competición RFEE",
+      "scope": "N",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10540",
+      "event_link_status": "verified"
     },
     {
       "date": "27/02/2027",
@@ -2493,7 +2562,9 @@
       "location": "SF ABS",
       "type": "Competición RFEE",
       "scope": "N",
-      "registration_deadline": ""
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10560",
+      "event_link_status": "verified"
     },
     {
       "date": "27/02/2027",
@@ -2503,7 +2574,9 @@
       "location": "SF ABS",
       "type": "Competición RFEE",
       "scope": "N",
-      "registration_deadline": ""
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10561",
+      "event_link_status": "verified"
     },
     {
       "date": "27/02/2027",
@@ -2513,7 +2586,9 @@
       "location": "SF ABS",
       "type": "Competición RFEE",
       "scope": "N",
-      "registration_deadline": ""
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10558",
+      "event_link_status": "verified"
     },
     {
       "date": "13/03/2027",
@@ -2523,7 +2598,68 @@
       "location": "SF VET70",
       "type": "Competición RFEE",
       "scope": "N",
-      "registration_deadline": ""
+      "registration_deadline": "",
+      "event_link_status": "unverified"
+    },
+    {
+      "date": "13/03/2027",
+      "name": "TLM",
+      "category": "VET30",
+      "modality": "I",
+      "location": "SF VET30",
+      "type": "Competición RFEE",
+      "scope": "N",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10523",
+      "event_link_status": "verified"
+    },
+    {
+      "date": "13/03/2027",
+      "name": "TLM",
+      "category": "VET40",
+      "modality": "I",
+      "location": "SF VET40",
+      "type": "Competición RFEE",
+      "scope": "N",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10524",
+      "event_link_status": "verified"
+    },
+    {
+      "date": "13/03/2027",
+      "name": "TLM",
+      "category": "VET50",
+      "modality": "I",
+      "location": "SF VET50",
+      "type": "Competición RFEE",
+      "scope": "N",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10525",
+      "event_link_status": "verified"
+    },
+    {
+      "date": "13/03/2027",
+      "name": "TLM",
+      "category": "VET60",
+      "modality": "I",
+      "location": "SF VET60",
+      "type": "Competición RFEE",
+      "scope": "N",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10526",
+      "event_link_status": "verified"
+    },
+    {
+      "date": "13/03/2027",
+      "name": "TLM",
+      "category": "VET70",
+      "modality": "I",
+      "location": "SF VET70",
+      "type": "Competición RFEE",
+      "scope": "N",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10527",
+      "event_link_status": "verified"
     },
     {
       "date": "20/03/2027",
@@ -2533,7 +2669,20 @@
       "location": "SF M14",
       "type": "Competición RFEE",
       "scope": "I",
-      "registration_deadline": ""
+      "registration_deadline": "",
+      "event_link_status": "unverified"
+    },
+    {
+      "date": "20/03/2027",
+      "name": "CIRCUITO EUROPEO M-14",
+      "category": "M14",
+      "modality": "I",
+      "location": "SF M14",
+      "type": "Competición RFEE",
+      "scope": "I",
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10293",
+      "event_link_status": "verified"
     },
     {
       "date": "17/04/2027",
@@ -2543,7 +2692,9 @@
       "location": "SF M15",
       "type": "Competición RFEE",
       "scope": "N",
-      "registration_deadline": ""
+      "registration_deadline": "",
+      "event_url": "https://app.skermo.org/calendar/public/RFEE?setLang=es#detail10533",
+      "event_link_status": "verified"
     }
   ],
   "results": [],
