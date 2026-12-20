@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: actualizar-dashboard-esgrima
+  group: actualizar-dashboard-esgrima-pruebas
   cancel-in-progress: true
 
 jobs:
@@ -32,14 +32,14 @@ jobs:
       - name: Descargar repositorio
         uses: actions/checkout@v4
         with:
-          ref: main
+          ref: pruebas-nueva-web
           fetch-depth: 0
 
 
-      - name: Sincronizar con main
+      - name: Sincronizar con rama de pruebas
         run: |
-          git fetch origin main
-          git reset --hard origin/main
+          git fetch origin pruebas-nueva-web
+          git reset --hard origin/pruebas-nueva-web
           git clean -fd
 
 
@@ -58,6 +58,7 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
+          pip install beautifulsoup4
 
 
       - name: Instalar Chromium para Playwright
@@ -74,6 +75,7 @@ jobs:
           test -f scripts/update_rfee.py
           test -f scripts/update_internal_rfee.py
           test -f scripts/update_fme.py
+          test -f scripts/update_tournament_links.py
 
           test -f data/nacional-rfee.json
           test -f data/regional-fme.json
@@ -92,6 +94,7 @@ jobs:
           python -m py_compile scripts/update_rfee.py
           python -m py_compile scripts/update_internal_rfee.py
           python -m py_compile scripts/update_fme.py
+          python -m py_compile scripts/update_tournament_links.py
 
 
       # ======================================================
@@ -379,6 +382,19 @@ jobs:
 
 
       # ======================================================
+      # ENLACES INDIVIDUALES DE TORNEOS RFEE Y FME
+      # ======================================================
+
+      - name: Actualizar enlaces individuales de torneos
+        run: |
+          python scripts/update_tournament_links.py --data-dir data
+
+      - name: Validar JSON tras actualizar enlaces
+        run: |
+          python -m json.tool data/nacional-rfee.json > /dev/null
+          python -m json.tool data/regional-fme.json > /dev/null
+
+      # ======================================================
       # RESUMEN
       # ======================================================
 
@@ -544,6 +560,6 @@ jobs:
 
           echo "Publicando commit..."
 
-          git push origin HEAD:main
+          git push origin HEAD:pruebas-nueva-web
 
           echo "Datos publicados correctamente."
