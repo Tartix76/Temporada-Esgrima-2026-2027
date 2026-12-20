@@ -1644,19 +1644,13 @@ def parse_calendar(html):
                 else "Competición RFEE"
             )
 
-            category = next(
-                (
-                    category_name
-                    for category_name
-                    in CATEGORIES
-                    if normalize(
-                        category_name
-                    )
-                    in combined
-                ),
-                "ABS",
+            category = (
+                clean(row[4]).upper()
+                if len(row) > 4
+                else ""
             )
-
+            if not category:
+                continue
             events.append(
                 {
                     "date": date,
@@ -1738,7 +1732,23 @@ def retrieve_calendar(
         )
 
         if events:
-            return events, page.url
+            # Preserve previously published events missing from the current
+              # Skermo view; do not silently truncate the season on refresh.
+              def event_key(item):
+                  return (
+                      item.get("date", ""),
+                      normalize(item.get("name", "")),
+                      item.get("category", ""),
+                      item.get("modality", ""),
+                  )
+              merged = {event_key(e): e for e in previous_calendar}
+              merged.update({event_key(e): e for e in events})
+              return sorted(merged.values(), key=lambda e: (
+                  e.get("date", "")[6:10],
+                  e.get("date", "")[3:5],
+                  e.get("date", "")[:2],
+                  e.get("name", ""),
+              )), page.url
 
         print(
             "AVISO: calendario nacional "
