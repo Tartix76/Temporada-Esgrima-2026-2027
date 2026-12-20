@@ -1,0 +1,11 @@
+{
+  "season": "2026-2027",
+  "description": "Pruebas previstas, solo introducir fechas contrastadas con el calendario RFEE/FME oficial. No sustituye Skermo.",
+  "sources": [
+    {
+      "federation": "RFEE",
+      "url": "https://esgrima.es/wp-content/uploads/2026/11/CALENDARIO-2026-2027_18noviembre.pdf"
+    }
+  ],
+  "events": []
+}
