@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: actualizar-dashboard-esgrima-pruebas
+  group: actualizar-dashboard-esgrima
   cancel-in-progress: true
 
 jobs:
@@ -32,14 +32,14 @@ jobs:
       - name: Descargar repositorio
         uses: actions/checkout@v4
         with:
-          ref: pruebas-nueva-web
+          ref: main
           fetch-depth: 0
 
 
-      - name: Sincronizar con rama de pruebas
+      - name: Sincronizar con main
         run: |
-          git fetch origin pruebas-nueva-web
-          git reset --hard origin/pruebas-nueva-web
+          git fetch origin main
+          git reset --hard origin/main
           git clean -fd
 
 
@@ -560,6 +560,6 @@ jobs:
 
           echo "Publicando commit..."
 
-          git push origin HEAD:pruebas-nueva-web
+          git push origin HEAD:main
 
           echo "Datos publicados correctamente."
