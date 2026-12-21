@@ -1,6 +1,6 @@
 {
-  "updated_at": "21/12/2026 07:38 UTC",
-  "source_updated_at": "2026-12-21T07:38:01+00:00",
+  "updated_at": "21/12/2026 13:16 UTC",
+  "source_updated_at": "2026-12-21T13:16:32+00:00",
   "season": "2026-2027",
   "filters": {
     "weapon": "Sable",
@@ -626,7 +626,7 @@
         "birth_date": "04/11/2011",
         "birth_year": "2011",
         "club": "SAMA-M",
-        "points": 7573.45
+        "points": 7710.87
       },
       {
         "position": 2,
@@ -660,13 +660,13 @@
       },
       {
         "position": 5,
-        "first_name": "5. KAMILA ALEXANDRA",
-        "last_name": "GONZALEZ CASARES",
-        "full_name": "5. KAMILA ALEXANDRA GONZALEZ CASARES",
-        "birth_date": "25/03/2010",
-        "birth_year": "2010",
-        "club": "CEA-V",
-        "points": 3659.06
+        "first_name": "5. ADRIANA",
+        "last_name": "VICENTE MORENO",
+        "full_name": "5. ADRIANA VICENTE MORENO",
+        "birth_date": "27/01/2013",
+        "birth_year": "2013",
+        "club": "SAMA-M",
+        "points": 4636.26
       },
       {
         "position": 6,
@@ -676,7 +676,7 @@
         "birth_date": "28/12/2011",
         "birth_year": "2011",
         "club": "CEA-V",
-        "points": 3513.46
+        "points": 3812.83
       },
       {
         "position": 7,
@@ -686,37 +686,37 @@
         "birth_date": "27/10/2010",
         "birth_year": "2010",
         "club": "CE-M",
-        "points": 3507.12
+        "points": 3811.32
       },
       {
         "position": 8,
-        "first_name": "8. CLARA",
+        "first_name": "8. KAMILA ALEXANDRA",
+        "last_name": "GONZALEZ CASARES",
+        "full_name": "8. KAMILA ALEXANDRA GONZALEZ CASARES",
+        "birth_date": "25/03/2010",
+        "birth_year": "2010",
+        "club": "CEA-V",
+        "points": 3659.06
+      },
+      {
+        "position": 9,
+        "first_name": "9. VICTORIA",
+        "last_name": "GARCÍA ALBERCA",
+        "full_name": "9. VICTORIA GARCÍA ALBERCA",
+        "birth_date": "20/10/2011",
+        "birth_year": "2011",
+        "club": "ELGATO-M",
+        "points": 3556.95
+      },
+      {
+        "position": 10,
+        "first_name": "10. CLARA",
         "last_name": "GÓMEZ DAMAS",
-        "full_name": "8. CLARA GÓMEZ DAMAS",
+        "full_name": "10. CLARA GÓMEZ DAMAS",
         "birth_date": "29/04/2010",
         "birth_year": "2010",
         "club": "CE-M",
         "points": 3442.83
-      },
-      {
-        "position": 9,
-        "first_name": "9. ADRIANA",
-        "last_name": "VICENTE MORENO",
-        "full_name": "9. ADRIANA VICENTE MORENO",
-        "birth_date": "27/01/2013",
-        "birth_year": "2013",
-        "club": "SAMA-M",
-        "points": 3352.0
-      },
-      {
-        "position": 10,
-        "first_name": "10. VICTORIA",
-        "last_name": "GARCÍA ALBERCA",
-        "full_name": "10. VICTORIA GARCÍA ALBERCA",
-        "birth_date": "20/10/2011",
-        "birth_year": "2011",
-        "club": "ELGATO-M",
-        "points": 3240.7
       },
       {
         "position": 11,
@@ -740,63 +740,63 @@
       },
       {
         "position": 13,
-        "first_name": "13. SARA",
+        "first_name": "13. ILLARI",
+        "last_name": "PIQUE OCCELLI",
+        "full_name": "13. ILLARI PIQUE OCCELLI",
+        "birth_date": "29/11/2010",
+        "birth_year": "2010",
+        "club": "CDF-SS",
+        "points": 2681.49
+      },
+      {
+        "position": 14,
+        "first_name": "14. SARA",
         "last_name": "PUGA GARCIA",
-        "full_name": "13. SARA PUGA GARCIA",
+        "full_name": "14. SARA PUGA GARCIA",
         "birth_date": "25/05/2013",
         "birth_year": "2013",
         "club": "CEEC-M",
         "points": 2590.57
       },
       {
-        "position": 14,
-        "first_name": "14. LUCÍA",
+        "position": 15,
+        "first_name": "15. LUCÍA",
         "last_name": "RÍOS OLARIA",
-        "full_name": "14. LUCÍA RÍOS OLARIA",
+        "full_name": "15. LUCÍA RÍOS OLARIA",
         "birth_date": "06/02/2011",
         "birth_year": "2011",
         "club": "CEA-V",
         "points": 2505.02
       },
       {
-        "position": 15,
-        "first_name": "15. ANA",
+        "position": 16,
+        "first_name": "16. ANA",
         "last_name": "SANCHEZ CORBELLA",
-        "full_name": "15. ANA SANCHEZ CORBELLA",
+        "full_name": "16. ANA SANCHEZ CORBELLA",
         "birth_date": "03/08/2013",
         "birth_year": "2013",
         "club": "SAMA-M",
-        "points": 2309.62
+        "points": 2372.78
       },
       {
-        "position": 16,
-        "first_name": "16. MARIÑA",
+        "position": 17,
+        "first_name": "17. MARIÑA",
         "last_name": "PRIETO VARELA",
-        "full_name": "16. MARIÑA PRIETO VARELA",
+        "full_name": "17. MARIÑA PRIETO VARELA",
         "birth_date": "14/02/2010",
         "birth_year": "2010",
         "club": "CEHE-PO",
         "points": 2190.83
       },
       {
-        "position": 17,
-        "first_name": "17. INES",
+        "position": 18,
+        "first_name": "18. INES",
         "last_name": "MUNRO DIAZ",
-        "full_name": "17. INES MUNRO DIAZ",
+        "full_name": "18. INES MUNRO DIAZ",
         "birth_date": "22/06/2010",
         "birth_year": "2010",
         "club": "CE-M",
         "points": 2153.93
-      },
-      {
-        "position": 18,
-        "first_name": "18. RITA",
-        "last_name": "PACHECO GAVINHOS",
-        "full_name": "18. RITA PACHECO GAVINHOS",
-        "birth_date": "09/10/2010",
-        "birth_year": "2010",
-        "club": "CEHE-PO",
-        "points": 1879.41
       },
       {
         "position": 19,
@@ -806,107 +806,107 @@
         "birth_date": "18/02/2011",
         "birth_year": "2011",
         "club": "CE-M",
-        "points": 1821.05
+        "points": 2056.81
       },
       {
         "position": 20,
-        "first_name": "20. ILLARI",
-        "last_name": "PIQUE OCCELLI",
-        "full_name": "20. ILLARI PIQUE OCCELLI",
-        "birth_date": "29/11/2010",
+        "first_name": "20. SOFIA",
+        "last_name": "SANCHEZ CORBELLA",
+        "full_name": "20. SOFIA SANCHEZ CORBELLA",
+        "birth_date": "22/10/2010",
         "birth_year": "2010",
-        "club": "CDF-SS",
-        "points": 1812.13
+        "club": "SAMA-M",
+        "points": 1959.4
       },
       {
         "position": 21,
-        "first_name": "21. CELIA",
+        "first_name": "21. RITA",
+        "last_name": "PACHECO GAVINHOS",
+        "full_name": "21. RITA PACHECO GAVINHOS",
+        "birth_date": "09/10/2010",
+        "birth_year": "2010",
+        "club": "CEHE-PO",
+        "points": 1879.41
+      },
+      {
+        "position": 22,
+        "first_name": "22. CELIA",
         "last_name": "SANCHEZ CORBELLA",
-        "full_name": "21. CELIA SANCHEZ CORBELLA",
+        "full_name": "22. CELIA SANCHEZ CORBELLA",
         "birth_date": "22/10/2010",
         "birth_year": "2010",
         "club": "SAMA-M",
         "points": 1805.89
       },
       {
-        "position": 22,
-        "first_name": "22. MARINA",
+        "position": 23,
+        "first_name": "23. LAURA",
+        "last_name": "VENTIMIGLIA",
+        "full_name": "23. LAURA VENTIMIGLIA",
+        "birth_date": "24/04/2012",
+        "birth_year": "2012",
+        "club": "SASLE-M",
+        "points": 1753.29
+      },
+      {
+        "position": 24,
+        "first_name": "24. SARA",
+        "last_name": "MARTIN HAGEL",
+        "full_name": "24. SARA MARTIN HAGEL",
+        "birth_date": "26/10/2012",
+        "birth_year": "2012",
+        "club": "SASLE-M",
+        "points": 1731.85
+      },
+      {
+        "position": 25,
+        "first_name": "25. MARINA",
         "last_name": "MUÑIZ AMO",
-        "full_name": "22. MARINA MUÑIZ AMO",
+        "full_name": "25. MARINA MUÑIZ AMO",
         "birth_date": "07/02/2011",
         "birth_year": "2011",
         "club": "CE-SG",
         "points": 1727.68
       },
       {
-        "position": 23,
-        "first_name": "23. ÁNGELA",
+        "position": 26,
+        "first_name": "26. ÁNGELA",
         "last_name": "PINAZO TORMO",
-        "full_name": "23. ÁNGELA PINAZO TORMO",
+        "full_name": "26. ÁNGELA PINAZO TORMO",
         "birth_date": "23/04/2010",
         "birth_year": "2010",
         "club": "CED-V",
         "points": 1679.28
       },
       {
-        "position": 24,
-        "first_name": "24. ANA",
+        "position": 27,
+        "first_name": "27. ANA",
         "last_name": "MOLINA ARCOS",
-        "full_name": "24. ANA MOLINA ARCOS",
+        "full_name": "27. ANA MOLINA ARCOS",
         "birth_date": "30/07/2011",
         "birth_year": "2011",
         "club": "AECLM-CR",
         "points": 1613.03
       },
       {
-        "position": 25,
-        "first_name": "25. SOFIA",
-        "last_name": "SANCHEZ CORBELLA",
-        "full_name": "25. SOFIA SANCHEZ CORBELLA",
-        "birth_date": "22/10/2010",
-        "birth_year": "2010",
-        "club": "SAMA-M",
-        "points": 1574.11
-      },
-      {
-        "position": 26,
-        "first_name": "26. SARA",
-        "last_name": "MARTIN HAGEL",
-        "full_name": "26. SARA MARTIN HAGEL",
-        "birth_date": "26/10/2012",
-        "birth_year": "2012",
-        "club": "SASLE-M",
-        "points": 1426.0
-      },
-      {
-        "position": 27,
-        "first_name": "27. NOELIA",
+        "position": 28,
+        "first_name": "28. NOELIA",
         "last_name": "DOSA PODAR",
-        "full_name": "27. NOELIA DOSA PODAR",
+        "full_name": "28. NOELIA DOSA PODAR",
         "birth_date": "18/10/2011",
         "birth_year": "2011",
         "club": "CEEC-M",
         "points": 1425.57
       },
       {
-        "position": 28,
-        "first_name": "28. GOYA",
+        "position": 29,
+        "first_name": "29. GOYA",
         "last_name": "RUIZ GARCÍA",
-        "full_name": "28. GOYA RUIZ GARCÍA",
+        "full_name": "29. GOYA RUIZ GARCÍA",
         "birth_date": "15/04/2010",
         "birth_year": "2010",
         "club": "CED-V",
-        "points": 1337.13
-      },
-      {
-        "position": 29,
-        "first_name": "29. LAURA",
-        "last_name": "VENTIMIGLIA",
-        "full_name": "29. LAURA VENTIMIGLIA",
-        "birth_date": "24/04/2012",
-        "birth_year": "2012",
-        "club": "SASLE-M",
-        "points": 1330.27
+        "points": 1404.41
       },
       {
         "position": 30,
@@ -920,23 +920,23 @@
       },
       {
         "position": 31,
-        "first_name": "31. CARMEN LAIA",
+        "first_name": "31. LOREA",
+        "last_name": "ARRIET ARRAZOLA",
+        "full_name": "31. LOREA ARRIET ARRAZOLA",
+        "birth_date": "09/08/2010",
+        "birth_year": "2010",
+        "club": "CDF-SS",
+        "points": 1263.45
+      },
+      {
+        "position": 32,
+        "first_name": "32. CARMEN LAIA",
         "last_name": "CUBELA MORILLO",
-        "full_name": "31. CARMEN LAIA CUBELA MORILLO",
+        "full_name": "32. CARMEN LAIA CUBELA MORILLO",
         "birth_date": "01/08/2010",
         "birth_year": "2010",
         "club": "CEHE-PO",
         "points": 1241.19
-      },
-      {
-        "position": 32,
-        "first_name": "32. LOREA",
-        "last_name": "ARRIET ARRAZOLA",
-        "full_name": "32. LOREA ARRIET ARRAZOLA",
-        "birth_date": "09/08/2010",
-        "birth_year": "2010",
-        "club": "CDF-SS",
-        "points": 1168.36
       },
       {
         "position": 33,
@@ -946,7 +946,7 @@
         "birth_date": "18/09/2011",
         "birth_year": "2011",
         "club": "CEEC-M",
-        "points": 1049.23
+        "points": 1195.91
       },
       {
         "position": 34,
@@ -956,57 +956,57 @@
         "birth_date": "29/09/2010",
         "birth_year": "2010",
         "club": "ELGATO-M",
-        "points": 999.23
+        "points": 1131.62
       },
       {
         "position": 35,
-        "first_name": "35. GADEA",
+        "first_name": "35. OLAIA",
+        "last_name": "URRUTXURTU MARTINEZ",
+        "full_name": "35. OLAIA URRUTXURTU MARTINEZ",
+        "birth_date": "05/11/2010",
+        "birth_year": "2010",
+        "club": "CEI-SS",
+        "points": 809.02
+      },
+      {
+        "position": 36,
+        "first_name": "36. GADEA",
         "last_name": "PRADO DEL ESTAL",
-        "full_name": "35. GADEA PRADO DEL ESTAL",
+        "full_name": "36. GADEA PRADO DEL ESTAL",
         "birth_date": "29/05/2014",
         "birth_year": "2014",
         "club": "ELGATO-M",
         "points": 779.17
       },
       {
-        "position": 36,
-        "first_name": "36. BLANCA",
+        "position": 37,
+        "first_name": "37. BLANCA",
         "last_name": "PES",
-        "full_name": "36. BLANCA PES",
+        "full_name": "37. BLANCA PES",
         "birth_date": "05/08/2013",
         "birth_year": "2013",
         "club": "CEEC-M",
         "points": 760.43
       },
       {
-        "position": 37,
-        "first_name": "37. CRISTINA",
+        "position": 38,
+        "first_name": "38. CRISTINA",
         "last_name": "AGÜERO SANZ",
-        "full_name": "37. CRISTINA AGÜERO SANZ",
+        "full_name": "38. CRISTINA AGÜERO SANZ",
         "birth_date": "15/11/2013",
         "birth_year": "2013",
         "club": "CEAL-M",
         "points": 724.39
       },
       {
-        "position": 38,
-        "first_name": "38. MELANIA",
+        "position": 39,
+        "first_name": "39. MELANIA",
         "last_name": "TUDELA MARTINEZ",
-        "full_name": "38. MELANIA TUDELA MARTINEZ",
+        "full_name": "39. MELANIA TUDELA MARTINEZ",
         "birth_date": "27/10/2012",
         "birth_year": "2012",
         "club": "CETORRE-MA",
         "points": 596.29
-      },
-      {
-        "position": 39,
-        "first_name": "39. OLAIA",
-        "last_name": "URRUTXURTU MARTINEZ",
-        "full_name": "39. OLAIA URRUTXURTU MARTINEZ",
-        "birth_date": "05/11/2010",
-        "birth_year": "2010",
-        "club": "CEI-SS",
-        "points": 544.02
       },
       {
         "position": 40,
@@ -1118,7 +1118,7 @@
         "birth_date": "31/08/2007",
         "birth_year": "2007",
         "club": "CE-M",
-        "points": 5899.4
+        "points": 7944.22
       },
       {
         "position": 2,
@@ -1128,7 +1128,7 @@
         "birth_date": "28/10/2007",
         "birth_year": "2007",
         "club": "CEL-M",
-        "points": 5294.31
+        "points": 7718.31
       },
       {
         "position": 3,
@@ -1138,7 +1138,7 @@
         "birth_date": "04/11/2011",
         "birth_year": "2011",
         "club": "SAMA-M",
-        "points": 4347.11
+        "points": 6086.28
       },
       {
         "position": 4,
@@ -1148,127 +1148,127 @@
         "birth_date": "14/12/2008",
         "birth_year": "2008",
         "club": "CDF-SS",
-        "points": 4322.76
+        "points": 6061.93
       },
       {
         "position": 5,
-        "first_name": "5. HELENA",
-        "last_name": "VILA BAILACH",
-        "full_name": "5. HELENA VILA BAILACH",
-        "birth_date": "16/09/2008",
-        "birth_year": "2008",
-        "club": "SAM-B",
-        "points": 3700.51
-      },
-      {
-        "position": 6,
-        "first_name": "6. VALERIA",
+        "first_name": "5. VALERIA",
         "last_name": "VERDE ALONSO",
-        "full_name": "6. VALERIA VERDE ALONSO",
+        "full_name": "5. VALERIA VERDE ALONSO",
         "birth_date": "25/09/2007",
         "birth_year": "2007",
         "club": "SAMA-M",
-        "points": 3450.92
+        "points": 4857.51
+      },
+      {
+        "position": 6,
+        "first_name": "6. HELENA",
+        "last_name": "VILA BAILACH",
+        "full_name": "6. HELENA VILA BAILACH",
+        "birth_date": "16/09/2008",
+        "birth_year": "2008",
+        "club": "SAM-B",
+        "points": 4754.85
       },
       {
         "position": 7,
-        "first_name": "7. CRISTINA",
+        "first_name": "7. HENAR",
+        "last_name": "VALVERDE MATE",
+        "full_name": "7. HENAR VALVERDE MATE",
+        "birth_date": "10/05/2007",
+        "birth_year": "2007",
+        "club": "CEST-AV",
+        "points": 4679.32
+      },
+      {
+        "position": 8,
+        "first_name": "8. GADEA",
+        "last_name": "PARAMO PEÑA",
+        "full_name": "8. GADEA PARAMO PEÑA",
+        "birth_date": "04/04/2009",
+        "birth_year": "2009",
+        "club": "ECC-BU",
+        "points": 3737.0
+      },
+      {
+        "position": 9,
+        "first_name": "9. MARÍA",
+        "last_name": "GONZÁLEZ DE HERRERO COBO",
+        "full_name": "9. MARÍA GONZÁLEZ DE HERRERO COBO",
+        "birth_date": "16/01/2011",
+        "birth_year": "2011",
+        "club": "CE-M",
+        "points": 3663.41
+      },
+      {
+        "position": 10,
+        "first_name": "10. ANGELA",
+        "last_name": "MARTELLA MARTELLA",
+        "full_name": "10. ANGELA MARTELLA MARTELLA",
+        "birth_date": "06/09/2009",
+        "birth_year": "2009",
+        "club": "CE-M",
+        "points": 3660.53
+      },
+      {
+        "position": 11,
+        "first_name": "11. IRIA",
+        "last_name": "ORTIZ HERAS",
+        "full_name": "11. IRIA ORTIZ HERAS",
+        "birth_date": "01/03/2007",
+        "birth_year": "2007",
+        "club": "CEA-V",
+        "points": 3447.19
+      },
+      {
+        "position": 12,
+        "first_name": "12. CRISTINA",
         "last_name": "LÓPEZ MARTÍNEZ",
-        "full_name": "7. CRISTINA LÓPEZ MARTÍNEZ",
+        "full_name": "12. CRISTINA LÓPEZ MARTÍNEZ",
         "birth_date": "01/09/2011",
         "birth_year": "2011",
         "club": "CE-M",
         "points": 3351.52
       },
       {
-        "position": 8,
-        "first_name": "8. HENAR",
-        "last_name": "VALVERDE MATE",
-        "full_name": "8. HENAR VALVERDE MATE",
-        "birth_date": "10/05/2007",
-        "birth_year": "2007",
-        "club": "CEST-AV",
-        "points": 3319.33
-      },
-      {
-        "position": 9,
-        "first_name": "9. GADEA",
-        "last_name": "PARAMO PEÑA",
-        "full_name": "9. GADEA PARAMO PEÑA",
-        "birth_date": "04/04/2009",
-        "birth_year": "2009",
-        "club": "ECC-BU",
-        "points": 2813.24
-      },
-      {
-        "position": 10,
-        "first_name": "10. NEREA",
+        "position": 13,
+        "first_name": "13. NEREA",
         "last_name": "THUAL TAENGUA",
-        "full_name": "10. NEREA THUAL TAENGUA",
+        "full_name": "13. NEREA THUAL TAENGUA",
         "birth_date": "06/10/2007",
         "birth_year": "2007",
         "club": "CED-V",
-        "points": 2776.34
-      },
-      {
-        "position": 11,
-        "first_name": "11. MARÍA",
-        "last_name": "GONZÁLEZ DE HERRERO COBO",
-        "full_name": "11. MARÍA GONZÁLEZ DE HERRERO COBO",
-        "birth_date": "16/01/2011",
-        "birth_year": "2011",
-        "club": "CE-M",
-        "points": 2660.37
-      },
-      {
-        "position": 12,
-        "first_name": "12. IRIA",
-        "last_name": "ORTIZ HERAS",
-        "full_name": "12. IRIA ORTIZ HERAS",
-        "birth_date": "01/03/2007",
-        "birth_year": "2007",
-        "club": "CEA-V",
-        "points": 2505.79
-      },
-      {
-        "position": 13,
-        "first_name": "13. CLARA",
-        "last_name": "GÓMEZ DAMAS",
-        "full_name": "13. CLARA GÓMEZ DAMAS",
-        "birth_date": "29/04/2010",
-        "birth_year": "2010",
-        "club": "CE-M",
-        "points": 2361.59
+        "points": 3320.92
       },
       {
         "position": 14,
-        "first_name": "14. ANGELA",
-        "last_name": "MARTELLA MARTELLA",
-        "full_name": "14. ANGELA MARTELLA MARTELLA",
-        "birth_date": "06/09/2009",
-        "birth_year": "2009",
-        "club": "CE-M",
-        "points": 2339.95
-      },
-      {
-        "position": 15,
-        "first_name": "15. ALEJANDRA",
-        "last_name": "JATIVA PLAZA",
-        "full_name": "15. ALEJANDRA JATIVA PLAZA",
-        "birth_date": "15/06/2010",
-        "birth_year": "2010",
-        "club": "SAMA-M",
-        "points": 2212.52
-      },
-      {
-        "position": 16,
-        "first_name": "16. MARIONA",
+        "first_name": "14. MARIONA",
         "last_name": "SANAHUJA DE LA TORRE",
-        "full_name": "16. MARIONA SANAHUJA DE LA TORRE",
+        "full_name": "14. MARIONA SANAHUJA DE LA TORRE",
         "birth_date": "05/05/2009",
         "birth_year": "2009",
         "club": "SAM-B",
-        "points": 2166.15
+        "points": 3126.49
+      },
+      {
+        "position": 15,
+        "first_name": "15. CLARA",
+        "last_name": "GÓMEZ DAMAS",
+        "full_name": "15. CLARA GÓMEZ DAMAS",
+        "birth_date": "29/04/2010",
+        "birth_year": "2010",
+        "club": "CE-M",
+        "points": 2997.34
+      },
+      {
+        "position": 16,
+        "first_name": "16. ALEJANDRA",
+        "last_name": "JATIVA PLAZA",
+        "full_name": "16. ALEJANDRA JATIVA PLAZA",
+        "birth_date": "15/06/2010",
+        "birth_year": "2010",
+        "club": "SAMA-M",
+        "points": 2860.74
       },
       {
         "position": 17,
@@ -1278,17 +1278,17 @@
         "birth_date": "18/03/2009",
         "birth_year": "2009",
         "club": "ELGATO-M",
-        "points": 1921.31
+        "points": 2611.08
       },
       {
         "position": 18,
-        "first_name": "18. PETRA",
-        "last_name": "ROHR LOPEZ",
-        "full_name": "18. PETRA ROHR LOPEZ",
-        "birth_date": "22/06/2007",
-        "birth_year": "2007",
+        "first_name": "18. IRENE",
+        "last_name": "FERRERO CARBALLO",
+        "full_name": "18. IRENE FERRERO CARBALLO",
+        "birth_date": "14/02/2008",
+        "birth_year": "2008",
         "club": "SASLE-M",
-        "points": 1834.75
+        "points": 2347.75
       },
       {
         "position": 19,
@@ -1298,17 +1298,17 @@
         "birth_date": "17/09/2009",
         "birth_year": "2009",
         "club": "CEB-M",
-        "points": 1758.85
+        "points": 2340.01
       },
       {
         "position": 20,
-        "first_name": "20. IRENE",
-        "last_name": "FERRERO CARBALLO",
-        "full_name": "20. IRENE FERRERO CARBALLO",
-        "birth_date": "14/02/2008",
-        "birth_year": "2008",
-        "club": "SASLE-M",
-        "points": 1672.6
+        "first_name": "20. CARLA",
+        "last_name": "JIMENO MORA",
+        "full_name": "20. CARLA JIMENO MORA",
+        "birth_date": "27/10/2010",
+        "birth_year": "2010",
+        "club": "CE-M",
+        "points": 2274.07
       },
       {
         "position": 21,
@@ -1318,67 +1318,67 @@
         "birth_date": "25/03/2010",
         "birth_year": "2010",
         "club": "CEA-V",
-        "points": 1613.32
+        "points": 2204.5
       },
       {
         "position": 22,
-        "first_name": "22. CARLA",
-        "last_name": "JIMENO MORA",
-        "full_name": "22. CARLA JIMENO MORA",
-        "birth_date": "27/10/2010",
-        "birth_year": "2010",
-        "club": "CE-M",
-        "points": 1612.72
-      },
-      {
-        "position": 23,
-        "first_name": "23. BELEN",
-        "last_name": "DEL RIO MORENO",
-        "full_name": "23. BELEN DEL RIO MORENO",
-        "birth_date": "10/11/2008",
-        "birth_year": "2008",
-        "club": "CE-M",
-        "points": 1344.69
-      },
-      {
-        "position": 24,
-        "first_name": "24. VICTORIA",
+        "first_name": "22. VICTORIA",
         "last_name": "GARCÍA ALBERCA",
-        "full_name": "24. VICTORIA GARCÍA ALBERCA",
+        "full_name": "22. VICTORIA GARCÍA ALBERCA",
         "birth_date": "20/10/2011",
         "birth_year": "2011",
         "club": "ELGATO-M",
-        "points": 1267.5
+        "points": 2174.76
       },
       {
-        "position": 25,
-        "first_name": "25. NOELIA",
+        "position": 23,
+        "first_name": "23. PETRA",
+        "last_name": "ROHR LOPEZ",
+        "full_name": "23. PETRA ROHR LOPEZ",
+        "birth_date": "22/06/2007",
+        "birth_year": "2007",
+        "club": "SASLE-M",
+        "points": 2057.19
+      },
+      {
+        "position": 24,
+        "first_name": "24. NOELIA",
         "last_name": "MATARRANZ GAVILAN",
-        "full_name": "25. NOELIA MATARRANZ GAVILAN",
+        "full_name": "24. NOELIA MATARRANZ GAVILAN",
         "birth_date": "19/01/2007",
         "birth_year": "2007",
         "club": "CEB-M",
-        "points": 1224.17
+        "points": 1825.79
       },
       {
-        "position": 26,
-        "first_name": "26. MARIÑA",
-        "last_name": "PRIETO VARELA",
-        "full_name": "26. MARIÑA PRIETO VARELA",
-        "birth_date": "14/02/2010",
-        "birth_year": "2010",
-        "club": "CEHE-PO",
-        "points": 1189.96
-      },
-      {
-        "position": 27,
-        "first_name": "27. JULIA",
+        "position": 25,
+        "first_name": "25. JULIA",
         "last_name": "CURTO OCHOA",
-        "full_name": "27. JULIA CURTO OCHOA",
+        "full_name": "25. JULIA CURTO OCHOA",
         "birth_date": "21/12/2010",
         "birth_year": "2010",
         "club": "CDF-SS",
-        "points": 1013.62
+        "points": 1637.48
+      },
+      {
+        "position": 26,
+        "first_name": "26. BELEN",
+        "last_name": "DEL RIO MORENO",
+        "full_name": "26. BELEN DEL RIO MORENO",
+        "birth_date": "10/11/2008",
+        "birth_year": "2008",
+        "club": "CE-M",
+        "points": 1561.85
+      },
+      {
+        "position": 27,
+        "first_name": "27. ILLARI",
+        "last_name": "PIQUE OCCELLI",
+        "full_name": "27. ILLARI PIQUE OCCELLI",
+        "birth_date": "29/11/2010",
+        "birth_year": "2010",
+        "club": "CDF-SS",
+        "points": 1515.29
       },
       {
         "position": 28,
@@ -1388,137 +1388,137 @@
         "birth_date": "07/11/2008",
         "birth_year": "2008",
         "club": "CED-V",
-        "points": 823.33
+        "points": 1359.53
       },
       {
         "position": 29,
-        "first_name": "29. CARMEN LAIA",
+        "first_name": "29. ADRIANA",
+        "last_name": "VICENTE MORENO",
+        "full_name": "29. ADRIANA VICENTE MORENO",
+        "birth_date": "27/01/2013",
+        "birth_year": "2013",
+        "club": "SAMA-M",
+        "points": 1349.92
+      },
+      {
+        "position": 30,
+        "first_name": "30. SOFIA",
+        "last_name": "SANCHEZ CORBELLA",
+        "full_name": "30. SOFIA SANCHEZ CORBELLA",
+        "birth_date": "22/10/2010",
+        "birth_year": "2010",
+        "club": "SAMA-M",
+        "points": 1328.48
+      },
+      {
+        "position": 31,
+        "first_name": "31. CARMEN",
+        "last_name": "DEL RÍO MORENO",
+        "full_name": "31. CARMEN DEL RÍO MORENO",
+        "birth_date": "18/02/2011",
+        "birth_year": "2011",
+        "club": "CE-M",
+        "points": 1320.76
+      },
+      {
+        "position": 32,
+        "first_name": "32. BIANCA",
+        "last_name": "SELLÉS BARQUERO",
+        "full_name": "32. BIANCA SELLÉS BARQUERO",
+        "birth_date": "28/12/2011",
+        "birth_year": "2011",
+        "club": "CEA-V",
+        "points": 1228.6
+      },
+      {
+        "position": 33,
+        "first_name": "33. MARIÑA",
+        "last_name": "PRIETO VARELA",
+        "full_name": "33. MARIÑA PRIETO VARELA",
+        "birth_date": "14/02/2010",
+        "birth_year": "2010",
+        "club": "CEHE-PO",
+        "points": 1189.96
+      },
+      {
+        "position": 34,
+        "first_name": "34. MAIALEN",
+        "last_name": "ESPINOZA",
+        "full_name": "34. MAIALEN ESPINOZA",
+        "birth_date": "23/12/2008",
+        "birth_year": "2008",
+        "club": "CDF-SS",
+        "points": 1185.55
+      },
+      {
+        "position": 35,
+        "first_name": "35. CELIA",
+        "last_name": "SANCHEZ CORBELLA",
+        "full_name": "35. CELIA SANCHEZ CORBELLA",
+        "birth_date": "22/10/2010",
+        "birth_year": "2010",
+        "club": "SAMA-M",
+        "points": 1013.32
+      },
+      {
+        "position": 36,
+        "first_name": "36. LUCÍA",
+        "last_name": "RÍOS OLARIA",
+        "full_name": "36. LUCÍA RÍOS OLARIA",
+        "birth_date": "06/02/2011",
+        "birth_year": "2011",
+        "club": "CEA-V",
+        "points": 986.2
+      },
+      {
+        "position": 37,
+        "first_name": "37. MARTINA",
+        "last_name": "PRADO DEL ESTAL",
+        "full_name": "37. MARTINA PRADO DEL ESTAL",
+        "birth_date": "29/09/2010",
+        "birth_year": "2010",
+        "club": "ELGATO-M",
+        "points": 972.1
+      },
+      {
+        "position": 38,
+        "first_name": "38. MARINA",
+        "last_name": "MUÑIZ AMO",
+        "full_name": "38. MARINA MUÑIZ AMO",
+        "birth_date": "07/02/2011",
+        "birth_year": "2011",
+        "club": "CE-SG",
+        "points": 854.23
+      },
+      {
+        "position": 39,
+        "first_name": "39. CLAUDIA",
+        "last_name": "FERNANDEZ LÓPEZ",
+        "full_name": "39. CLAUDIA FERNANDEZ LÓPEZ",
+        "birth_date": "10/03/2009",
+        "birth_year": "2009",
+        "club": "AEC-CU",
+        "points": 852.32
+      },
+      {
+        "position": 40,
+        "first_name": "40. CARMEN LAIA",
         "last_name": "CUBELA MORILLO",
-        "full_name": "29. CARMEN LAIA CUBELA MORILLO",
+        "full_name": "40. CARMEN LAIA CUBELA MORILLO",
         "birth_date": "01/08/2010",
         "birth_year": "2010",
         "club": "CEHE-PO",
         "points": 804.51
       },
       {
-        "position": 30,
-        "first_name": "30. CARMEN",
-        "last_name": "DEL RÍO MORENO",
-        "full_name": "30. CARMEN DEL RÍO MORENO",
-        "birth_date": "18/02/2011",
-        "birth_year": "2011",
-        "club": "CE-M",
-        "points": 792.67
-      },
-      {
-        "position": 31,
-        "first_name": "31. CELIA",
-        "last_name": "SANCHEZ CORBELLA",
-        "full_name": "31. CELIA SANCHEZ CORBELLA",
-        "birth_date": "22/10/2010",
-        "birth_year": "2010",
-        "club": "SAMA-M",
-        "points": 785.5
-      },
-      {
-        "position": 32,
-        "first_name": "32. LUCIA",
-        "last_name": "RIVERO REDONDO",
-        "full_name": "32. LUCIA RIVERO REDONDO",
-        "birth_date": "01/11/2008",
-        "birth_year": "2008",
-        "club": "COE-M",
-        "points": 729.6
-      },
-      {
-        "position": 33,
-        "first_name": "33. SOFIA",
-        "last_name": "SANCHEZ CORBELLA",
-        "full_name": "33. SOFIA SANCHEZ CORBELLA",
-        "birth_date": "22/10/2010",
-        "birth_year": "2010",
-        "club": "SAMA-M",
-        "points": 715.98
-      },
-      {
-        "position": 34,
-        "first_name": "34. MARTINA",
-        "last_name": "PRADO DEL ESTAL",
-        "full_name": "34. MARTINA PRADO DEL ESTAL",
-        "birth_date": "29/09/2010",
-        "birth_year": "2010",
-        "club": "ELGATO-M",
-        "points": 696.59
-      },
-      {
-        "position": 35,
-        "first_name": "35. LUCÍA",
-        "last_name": "RÍOS OLARIA",
-        "full_name": "35. LUCÍA RÍOS OLARIA",
-        "birth_date": "06/02/2011",
-        "birth_year": "2011",
-        "club": "CEA-V",
-        "points": 690.23
-      },
-      {
-        "position": 36,
-        "first_name": "36. RITA",
-        "last_name": "PACHECO GAVINHOS",
-        "full_name": "36. RITA PACHECO GAVINHOS",
-        "birth_date": "09/10/2010",
-        "birth_year": "2010",
-        "club": "CEHE-PO",
-        "points": 681.23
-      },
-      {
-        "position": 37,
-        "first_name": "37. BIANCA",
-        "last_name": "SELLÉS BARQUERO",
-        "full_name": "37. BIANCA SELLÉS BARQUERO",
-        "birth_date": "28/12/2011",
-        "birth_year": "2011",
-        "club": "CEA-V",
-        "points": 657.09
-      },
-      {
-        "position": 38,
-        "first_name": "38. ANNA",
-        "last_name": "GALLEGO AGUSTI",
-        "full_name": "38. ANNA GALLEGO AGUSTI",
-        "birth_date": "26/10/2012",
-        "birth_year": "2012",
-        "club": "SAM-B",
-        "points": 629.46
-      },
-      {
-        "position": 39,
-        "first_name": "39. MAIALEN",
-        "last_name": "ESPINOZA",
-        "full_name": "39. MAIALEN ESPINOZA",
-        "birth_date": "23/12/2008",
-        "birth_year": "2008",
-        "club": "CDF-SS",
-        "points": 623.34
-      },
-      {
-        "position": 40,
-        "first_name": "40. MARINA",
-        "last_name": "MUÑIZ AMO",
-        "full_name": "40. MARINA MUÑIZ AMO",
-        "birth_date": "07/02/2011",
-        "birth_year": "2011",
-        "club": "CE-SG",
-        "points": 565.26
-      },
-      {
         "position": 41,
-        "first_name": "41. CLAUDIA",
-        "last_name": "FERNANDEZ LÓPEZ",
-        "full_name": "41. CLAUDIA FERNANDEZ LÓPEZ",
-        "birth_date": "10/03/2009",
-        "birth_year": "2009",
-        "club": "AEC-CU",
-        "points": 549.15
+        "first_name": "41. LAURA",
+        "last_name": "VENTIMIGLIA",
+        "full_name": "41. LAURA VENTIMIGLIA",
+        "birth_date": "24/04/2012",
+        "birth_year": "2012",
+        "club": "SASLE-M",
+        "points": 789.02
       },
       {
         "position": 42,
@@ -1528,57 +1528,57 @@
         "birth_date": "27/08/2009",
         "birth_year": "2009",
         "club": "CEL-M",
-        "points": 545.04
+        "points": 778.35
       },
       {
         "position": 43,
-        "first_name": "43. ILLARI",
-        "last_name": "PIQUE OCCELLI",
-        "full_name": "43. ILLARI PIQUE OCCELLI",
-        "birth_date": "29/11/2010",
-        "birth_year": "2010",
-        "club": "CDF-SS",
-        "points": 534.49
-      },
-      {
-        "position": 44,
-        "first_name": "44. ÁNGELA",
+        "first_name": "43. ÁNGELA",
         "last_name": "PINAZO TORMO",
-        "full_name": "44. ÁNGELA PINAZO TORMO",
+        "full_name": "43. ÁNGELA PINAZO TORMO",
         "birth_date": "23/04/2010",
         "birth_year": "2010",
         "club": "CED-V",
-        "points": 511.71
+        "points": 768.28
+      },
+      {
+        "position": 44,
+        "first_name": "44. LUCIA",
+        "last_name": "RIVERO REDONDO",
+        "full_name": "44. LUCIA RIVERO REDONDO",
+        "birth_date": "01/11/2008",
+        "birth_year": "2008",
+        "club": "COE-M",
+        "points": 729.6
       },
       {
         "position": 45,
-        "first_name": "45. MARIA",
-        "last_name": "LORA GOMÁ",
-        "full_name": "45. MARIA LORA GOMÁ",
-        "birth_date": "23/07/2008",
-        "birth_year": "2008",
-        "club": "CBC-CA",
-        "points": 393.96
+        "first_name": "45. RITA",
+        "last_name": "PACHECO GAVINHOS",
+        "full_name": "45. RITA PACHECO GAVINHOS",
+        "birth_date": "09/10/2010",
+        "birth_year": "2010",
+        "club": "CEHE-PO",
+        "points": 681.23
       },
       {
         "position": 46,
-        "first_name": "46. INES",
-        "last_name": "MUNRO DIAZ",
-        "full_name": "46. INES MUNRO DIAZ",
-        "birth_date": "22/06/2010",
-        "birth_year": "2010",
-        "club": "CE-M",
-        "points": 384.5
-      },
-      {
-        "position": 47,
-        "first_name": "47. CARLA",
+        "first_name": "46. CARLA",
         "last_name": "MUÑOZ PAZOS",
-        "full_name": "47. CARLA MUÑOZ PAZOS",
+        "full_name": "46. CARLA MUÑOZ PAZOS",
         "birth_date": "07/03/2009",
         "birth_year": "2009",
         "club": "SAM-B",
-        "points": 368.69
+        "points": 637.73
+      },
+      {
+        "position": 47,
+        "first_name": "47. ANNA",
+        "last_name": "GALLEGO AGUSTI",
+        "full_name": "47. ANNA GALLEGO AGUSTI",
+        "birth_date": "26/10/2012",
+        "birth_year": "2012",
+        "club": "SAM-B",
+        "points": 629.46
       },
       {
         "position": 48,
@@ -1588,17 +1588,17 @@
         "birth_date": "09/08/2010",
         "birth_year": "2010",
         "club": "CDF-SS",
-        "points": 335.53
+        "points": 617.68
       },
       {
         "position": 49,
-        "first_name": "49. ADRIANA",
-        "last_name": "VICENTE MORENO",
-        "full_name": "49. ADRIANA VICENTE MORENO",
-        "birth_date": "27/01/2013",
+        "first_name": "49. ANA",
+        "last_name": "SANCHEZ CORBELLA",
+        "full_name": "49. ANA SANCHEZ CORBELLA",
+        "birth_date": "03/08/2013",
         "birth_year": "2013",
         "club": "SAMA-M",
-        "points": 322.51
+        "points": 585.89
       },
       {
         "position": 50,
@@ -1608,127 +1608,127 @@
         "birth_date": "15/04/2010",
         "birth_year": "2010",
         "club": "CED-V",
-        "points": 300.19
+        "points": 550.74
       },
       {
         "position": 51,
-        "first_name": "51. ANGELA",
+        "first_name": "51. AINARA",
+        "last_name": "CHACON UNGUREANU",
+        "full_name": "51. AINARA CHACON UNGUREANU",
+        "birth_date": "18/09/2011",
+        "birth_year": "2011",
+        "club": "CEEC-M",
+        "points": 531.82
+      },
+      {
+        "position": 52,
+        "first_name": "52. MARIA",
+        "last_name": "LORA GOMÁ",
+        "full_name": "52. MARIA LORA GOMÁ",
+        "birth_date": "23/07/2008",
+        "birth_year": "2008",
+        "club": "CBC-CA",
+        "points": 393.96
+      },
+      {
+        "position": 53,
+        "first_name": "53. INES",
+        "last_name": "MUNRO DIAZ",
+        "full_name": "53. INES MUNRO DIAZ",
+        "birth_date": "22/06/2010",
+        "birth_year": "2010",
+        "club": "CE-M",
+        "points": 384.5
+      },
+      {
+        "position": 54,
+        "first_name": "54. CLAUDIA",
+        "last_name": "GOMEZ PEREZ",
+        "full_name": "54. CLAUDIA GOMEZ PEREZ",
+        "birth_date": "31/12/2009",
+        "birth_year": "2009",
+        "club": "CEB-M",
+        "points": 377.06
+      },
+      {
+        "position": 55,
+        "first_name": "55. ANGELA",
         "last_name": "NOGUEIRA GARCÍA",
-        "full_name": "51. ANGELA NOGUEIRA GARCÍA",
+        "full_name": "55. ANGELA NOGUEIRA GARCÍA",
         "birth_date": "19/05/2008",
         "birth_year": "2008",
         "club": "CEHE-PO",
         "points": 290.21
       },
       {
-        "position": 52,
-        "first_name": "52. ANA",
-        "last_name": "SANCHEZ CORBELLA",
-        "full_name": "52. ANA SANCHEZ CORBELLA",
-        "birth_date": "03/08/2013",
-        "birth_year": "2013",
-        "club": "SAMA-M",
-        "points": 267.68
+        "position": 56,
+        "first_name": "56. SARA",
+        "last_name": "MARTIN HAGEL",
+        "full_name": "56. SARA MARTIN HAGEL",
+        "birth_date": "26/10/2012",
+        "birth_year": "2012",
+        "club": "SASLE-M",
+        "points": 284.47
       },
       {
-        "position": 53,
-        "first_name": "53. DAYLIN",
+        "position": 57,
+        "first_name": "57. LUPE",
+        "last_name": "HERNANDEZ MARTINEZ",
+        "full_name": "57. LUPE HERNANDEZ MARTINEZ",
+        "birth_date": "18/03/2009",
+        "birth_year": "2009",
+        "club": "CEI-SS",
+        "points": 272.57
+      },
+      {
+        "position": 58,
+        "first_name": "58. DAYLIN",
         "last_name": "SUÑER",
-        "full_name": "53. DAYLIN SUÑER",
+        "full_name": "58. DAYLIN SUÑER",
         "birth_date": "09/04/2009",
         "birth_year": "2009",
         "club": "SASLE-M",
         "points": 251.22
       },
       {
-        "position": 54,
-        "first_name": "54. JULIA",
+        "position": 59,
+        "first_name": "59. JULIA",
         "last_name": "PRUÑONOSA ORERO",
-        "full_name": "54. JULIA PRUÑONOSA ORERO",
+        "full_name": "59. JULIA PRUÑONOSA ORERO",
         "birth_date": "09/07/2009",
         "birth_year": "2009",
         "club": "CED-V",
         "points": 250.6
       },
       {
-        "position": 55,
-        "first_name": "55. NOELIA",
+        "position": 60,
+        "first_name": "60. OLAIA",
+        "last_name": "URRUTXURTU MARTINEZ",
+        "full_name": "60. OLAIA URRUTXURTU MARTINEZ",
+        "birth_date": "05/11/2010",
+        "birth_year": "2010",
+        "club": "CEI-SS",
+        "points": 247.58
+      },
+      {
+        "position": 61,
+        "first_name": "61. NOELIA",
         "last_name": "DOSA PODAR",
-        "full_name": "55. NOELIA DOSA PODAR",
+        "full_name": "61. NOELIA DOSA PODAR",
         "birth_date": "18/10/2011",
         "birth_year": "2011",
         "club": "CEEC-M",
         "points": 240.83
       },
       {
-        "position": 56,
-        "first_name": "56. LAURA",
-        "last_name": "VENTIMIGLIA",
-        "full_name": "56. LAURA VENTIMIGLIA",
-        "birth_date": "24/04/2012",
-        "birth_year": "2012",
-        "club": "SASLE-M",
-        "points": 235.78
-      },
-      {
-        "position": 57,
-        "first_name": "57. ALBA",
+        "position": 62,
+        "first_name": "62. ALBA",
         "last_name": "MARTÍNEZ GONZÁLEZ",
-        "full_name": "57. ALBA MARTÍNEZ GONZÁLEZ",
+        "full_name": "62. ALBA MARTÍNEZ GONZÁLEZ",
         "birth_date": "25/09/2011",
         "birth_year": "2011",
         "club": "CEHE-PO",
         "points": 230.84
-      },
-      {
-        "position": 58,
-        "first_name": "58. AINARA",
-        "last_name": "CHACON UNGUREANU",
-        "full_name": "58. AINARA CHACON UNGUREANU",
-        "birth_date": "18/09/2011",
-        "birth_year": "2011",
-        "club": "CEEC-M",
-        "points": 221.24
-      },
-      {
-        "position": 59,
-        "first_name": "59. CLAUDIA",
-        "last_name": "GOMEZ PEREZ",
-        "full_name": "59. CLAUDIA GOMEZ PEREZ",
-        "birth_date": "31/12/2009",
-        "birth_year": "2009",
-        "club": "CEB-M",
-        "points": 114.33
-      },
-      {
-        "position": 60,
-        "first_name": "60. SARA",
-        "last_name": "MARTIN HAGEL",
-        "full_name": "60. SARA MARTIN HAGEL",
-        "birth_date": "26/10/2012",
-        "birth_year": "2012",
-        "club": "SASLE-M",
-        "points": 39.79
-      },
-      {
-        "position": 61,
-        "first_name": "61. OLAIA",
-        "last_name": "URRUTXURTU MARTINEZ",
-        "full_name": "61. OLAIA URRUTXURTU MARTINEZ",
-        "birth_date": "05/11/2010",
-        "birth_year": "2010",
-        "club": "CEI-SS",
-        "points": 35.58
-      },
-      {
-        "position": 62,
-        "first_name": "62. LUPE",
-        "last_name": "HERNANDEZ MARTINEZ",
-        "full_name": "62. LUPE HERNANDEZ MARTINEZ",
-        "birth_date": "18/03/2009",
-        "birth_year": "2009",
-        "club": "CEI-SS",
-        "points": 33.64
       }
     ],
     "ABS": [
@@ -2698,7 +2698,7 @@
   ],
   "results": [],
   "internal_rankings_status": "fallback",
-  "internal_rankings_updated_at": "21/12/2026 07:38 UTC",
+  "internal_rankings_updated_at": "21/12/2026 13:16 UTC",
   "internal_rankings": {
     "M17": {
       "label": "Cadete",
@@ -3489,7 +3489,7 @@
     "M17": {
       "rows": 49,
       "positive_points": 48,
-      "maximum_points": 7573.45,
+      "maximum_points": 7710.87,
       "first_two": [
         "1. VIOLETA MARTI PRADA",
         "2. MARÍA GONZÁLEZ DE HERRERO COBO"
@@ -3498,7 +3498,7 @@
     "M20": {
       "rows": 62,
       "positive_points": 62,
-      "maximum_points": 5899.4,
+      "maximum_points": 7944.22,
       "first_two": [
         "1. LUCIA JIMENO MORA",
         "2. LAIA MARTÍN HERNÁNDEZ"
