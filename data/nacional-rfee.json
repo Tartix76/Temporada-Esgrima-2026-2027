@@ -1,6 +1,6 @@
 {
-  "updated_at": "29/12/2026 07:09 UTC",
-  "source_updated_at": "2026-12-29T07:09:37+00:00",
+  "updated_at": "29/12/2026 19:59 UTC",
+  "source_updated_at": "2026-12-29T19:59:15+00:00",
   "season": "2026-2027",
   "filters": {
     "weapon": "Sable",
@@ -299,21 +299,21 @@
       {
         "position": 3,
         "first_name": "3. SARA",
-        "last_name": "PUGA GARCIA",
-        "full_name": "3. SARA PUGA GARCIA",
-        "birth_date": "25/05/2013",
-        "birth_year": "2013",
-        "club": "CEEC-M",
+        "last_name": "MARTIN HAGEL",
+        "full_name": "3. SARA MARTIN HAGEL",
+        "birth_date": "26/10/2012",
+        "birth_year": "2012",
+        "club": "SASLE-M",
         "points": 1705.8
       },
       {
         "position": 4,
         "first_name": "4. SARA",
-        "last_name": "MARTIN HAGEL",
-        "full_name": "4. SARA MARTIN HAGEL",
-        "birth_date": "26/10/2012",
-        "birth_year": "2012",
-        "club": "SASLE-M",
+        "last_name": "PUGA GARCIA",
+        "full_name": "4. SARA PUGA GARCIA",
+        "birth_date": "25/05/2013",
+        "birth_year": "2013",
+        "club": "CEEC-M",
         "points": 1705.8
       },
       {
@@ -2698,7 +2698,7 @@
   ],
   "results": [],
   "internal_rankings_status": "fallback",
-  "internal_rankings_updated_at": "29/12/2026 07:09 UTC",
+  "internal_rankings_updated_at": "29/12/2026 19:59 UTC",
   "internal_rankings": {
     "M17": {
       "label": "Cadete",
