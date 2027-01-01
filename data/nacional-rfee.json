@@ -1,6 +1,6 @@
 {
-  "updated_at": "31/12/2026 19:52 UTC",
-  "source_updated_at": "2026-12-31T19:52:42+00:00",
+  "updated_at": "01/01/2027 06:57 UTC",
+  "source_updated_at": "2027-01-01T06:57:04+00:00",
   "season": "2026-2027",
   "filters": {
     "weapon": "Sable",
@@ -2698,7 +2698,7 @@
   ],
   "results": [],
   "internal_rankings_status": "fallback",
-  "internal_rankings_updated_at": "31/12/2026 19:52 UTC",
+  "internal_rankings_updated_at": "01/01/2027 06:57 UTC",
   "internal_rankings": {
     "M17": {
       "label": "Cadete",
